@@ -1,0 +1,2804 @@
+{
+  "bookId": "dolina-sovesti",
+  "bookTitle": "Долина Совести",
+  "bookAuthor": "Марина и Сергей Дяченко",
+  "totalDurationSec": 4726.66,
+  "defaultQuestionDurationSec": 12,
+  "chapters": [
+    {
+      "id": "ch00",
+      "number": 0,
+      "title": "Раздел 0. Об авторе и книге",
+      "shortTitle": "Об авторе и книге",
+      "duration": 309.9,
+      "audio": "media/chapters/ch00.flac",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch00_001.webp",
+          "title": "Закрытая книга на ночном столе"
+        },
+        {
+          "time": 6.6,
+          "src": "media/slides/ch00_002.webp",
+          "title": "Отложенный том и возвращение взгляда"
+        },
+        {
+          "time": 20.38,
+          "src": "media/slides/ch00_003.webp",
+          "title": "Обложка сказочной книги в мягком свете"
+        },
+        {
+          "time": 36.74,
+          "src": "media/slides/ch00_004.webp",
+          "title": "Театральный свет и тихий кабинет"
+        },
+        {
+          "time": 48.16,
+          "src": "media/slides/ch00_005.webp",
+          "title": "Обычный двор на границе тумана"
+        },
+        {
+          "time": 59.02,
+          "src": "media/slides/ch00_006.webp",
+          "title": "Обычный быт и единственная трещина"
+        },
+        {
+          "time": 71.26,
+          "src": "media/slides/ch00_007.webp",
+          "title": "Тесная комната без спасительных чудес"
+        },
+        {
+          "time": 84.38,
+          "src": "media/slides/ch00_008.webp",
+          "title": "Порог предупреждения"
+        },
+        {
+          "time": 92.04,
+          "src": "media/slides/ch00_009.webp",
+          "title": "Осколок стекла и тугой узел верёвки"
+        },
+        {
+          "time": 106.32,
+          "src": "media/slides/ch00_010.webp",
+          "title": "Туманная долина из детской сказки"
+        },
+        {
+          "time": 113.22,
+          "src": "media/slides/ch00_011.webp",
+          "title": "Гран-Грэм на краю Долины Совести"
+        },
+        {
+          "time": 122.62,
+          "src": "media/slides/ch00_012.webp",
+          "title": "Туманная тропа для бессовестного"
+        },
+        {
+          "time": 130.24,
+          "src": "media/slides/ch00_013.webp",
+          "title": "Влад у окна перед туманом"
+        },
+        {
+          "time": 136.8,
+          "src": "media/slides/ch00_014.webp",
+          "title": "Перемена оптики: путы и совесть"
+        },
+        {
+          "time": 149.86,
+          "src": "media/slides/ch00_015.webp",
+          "title": "Остановка на полпути в долине"
+        },
+        {
+          "time": 161.02,
+          "src": "media/slides/ch00_016.webp",
+          "title": "Круг первый: пауза у порога"
+        },
+        {
+          "time": 165.38,
+          "src": "media/slides/ch00_017.webp",
+          "title": "Тишина внутреннего пространства"
+        },
+        {
+          "time": 176.94,
+          "src": "media/slides/ch00_018.webp",
+          "title": "Природа привязанности: две тени"
+        },
+        {
+          "time": 182.6,
+          "src": "media/slides/ch00_019.webp",
+          "title": "Жёсткий договор с читателем"
+        },
+        {
+          "time": 189.06,
+          "src": "media/slides/ch00_020.webp",
+          "title": "Смертельное притяжение в толпе"
+        },
+        {
+          "time": 200.94,
+          "src": "media/slides/ch00_021.webp",
+          "title": "Опасность обычной близости"
+        },
+        {
+          "time": 206.7,
+          "src": "media/slides/ch00_022.webp",
+          "title": "Тайна без источника"
+        },
+        {
+          "time": 212.34,
+          "src": "media/slides/ch00_023.webp",
+          "title": "Ни формулы, ни таблетки"
+        },
+        {
+          "time": 219.44,
+          "src": "media/slides/ch00_024.webp",
+          "title": "Вопрос о скрытой природе дара"
+        },
+        {
+          "time": 231.44,
+          "src": "media/slides/ch00_025.webp",
+          "title": "Невозможность лекарства"
+        },
+        {
+          "time": 238.92,
+          "src": "media/slides/ch00_026.webp",
+          "title": "Мир без технического спасения"
+        },
+        {
+          "time": 248.36,
+          "src": "media/slides/ch00_027.webp",
+          "title": "Пролог: письмо без обратного адреса"
+        },
+        {
+          "time": 254.54,
+          "src": "media/slides/ch00_028.webp",
+          "title": "Исповедь к далёкой женщине"
+        },
+        {
+          "time": 262.94,
+          "src": "media/slides/ch00_029.webp",
+          "title": "Обычный человек в толпе"
+        },
+        {
+          "time": 271.18,
+          "src": "media/slides/ch00_030.webp",
+          "title": "Портрет Влада в зеркале"
+        },
+        {
+          "time": 279.88,
+          "src": "media/slides/ch00_031.webp",
+          "title": "Симпатия случайных прохожих"
+        },
+        {
+          "time": 283.72,
+          "src": "media/slides/ch00_032.webp",
+          "title": "Свидетель на безопасном расстоянии"
+        },
+        {
+          "time": 291.0,
+          "src": "media/slides/ch00_033.webp",
+          "title": "Просьба: разреши только писать"
+        },
+        {
+          "time": 296.34,
+          "src": "media/slides/ch00_034.webp",
+          "title": "Отмотка времени назад"
+        },
+        {
+          "time": 306.32,
+          "src": "media/slides/ch00_035.webp",
+          "title": "Порог двенадцати лет"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_c01_ch00_0",
+          "shortsCode": "Круг 1",
+          "time": 137.0,
+          "question": "Почему книга называется «Долина Совести», а не «Путы» — и почему её проходит только бессовестный?",
+          "anchor": "Остановимся на этом с самого порога. Почему смена названия с",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c02_ch00_1",
+          "shortsCode": "Круг 2",
+          "time": 219.64,
+          "question": "Зачем авторы скрывают природу дара — и почему в этом мире нет «технического спасения»?",
+          "anchor": "И вот второй вопрос, который стоит держать в голове, пока",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        }
+      ],
+      "circles": []
+    },
+    {
+      "id": "ch01",
+      "number": 1,
+      "title": "Раздел 1. Школа и грибница",
+      "shortTitle": "Школа и грибница",
+      "duration": 357.28,
+      "audio": "media/chapters/ch01.flac",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch01_001.webp",
+          "title": "Двенадцатилетний Влад у школьного окна"
+        },
+        {
+          "time": 3.68,
+          "src": "media/slides/ch01_002.webp",
+          "title": "Хрупкий нейтралитет с Кукушкой"
+        },
+        {
+          "time": 10.76,
+          "src": "media/slides/ch01_003.webp",
+          "title": "Память о старой детской драке"
+        },
+        {
+          "time": 19.8,
+          "src": "media/slides/ch01_004.webp",
+          "title": "Дружба с Димкой Шило"
+        },
+        {
+          "time": 24.06,
+          "src": "media/slides/ch01_005.webp",
+          "title": "День рождения изгоя Ждана"
+        },
+        {
+          "time": 28.88,
+          "src": "media/slides/ch01_006.webp",
+          "title": "Бедный квартал Ждана"
+        },
+        {
+          "time": 36.22,
+          "src": "media/slides/ch01_007.webp",
+          "title": "Белая сорочка, кулёк конфет и гитара"
+        },
+        {
+          "time": 43.0,
+          "src": "media/slides/ch01_008.webp",
+          "title": "Выкуп за один день покоя"
+        },
+        {
+          "time": 52.34,
+          "src": "media/slides/ch01_009.webp",
+          "title": "Глеб Погасий клеит листок на спину"
+        },
+        {
+          "time": 59.78,
+          "src": "media/slides/ch01_010.webp",
+          "title": "«У тебя шнурок развязался»"
+        },
+        {
+          "time": 73.4,
+          "src": "media/slides/ch01_011.webp",
+          "title": "Окружение у выхода из школы"
+        },
+        {
+          "time": 83.18,
+          "src": "media/slides/ch01_012.webp",
+          "title": "Решение не отступать"
+        },
+        {
+          "time": 86.8,
+          "src": "media/slides/ch01_013.webp",
+          "title": "Отчаянная драка у крыльца"
+        },
+        {
+          "time": 92.64,
+          "src": "media/slides/ch01_014.webp",
+          "title": "Пять дней ангины и тишины"
+        },
+        {
+          "time": 98.32,
+          "src": "media/slides/ch01_015.webp",
+          "title": "Не смолкающий дисковый телефон"
+        },
+        {
+          "time": 111.05,
+          "src": "media/slides/ch01_016.webp",
+          "title": "Угрюмая толпа под окнами"
+        },
+        {
+          "time": 120.2,
+          "src": "media/slides/ch01_017.webp",
+          "title": "Прикосновение Ждана к рукаву"
+        },
+        {
+          "time": 128.72,
+          "src": "media/slides/ch01_018.webp",
+          "title": "Улыбка сломленного Кукушки"
+        },
+        {
+          "time": 138.56,
+          "src": "media/slides/ch01_019.webp",
+          "title": "Наивное детское довольство"
+        },
+        {
+          "time": 146.42,
+          "src": "media/slides/ch01_020.webp",
+          "title": "Первая точка слома"
+        },
+        {
+          "time": 162.06,
+          "src": "media/slides/ch01_021.webp",
+          "title": "Сила в обличье справедливости"
+        },
+        {
+          "time": 178.02,
+          "src": "media/slides/ch01_022.webp",
+          "title": "Два года спустя: тень страха"
+        },
+        {
+          "time": 184.32,
+          "src": "media/slides/ch01_023.webp",
+          "title": "Танцплощадка и старшеклассница Иза"
+        },
+        {
+          "time": 193.85,
+          "src": "media/slides/ch01_024.webp",
+          "title": "Болезнь и мгновенный румянец Изы"
+        },
+        {
+          "time": 202.5,
+          "src": "media/slides/ch01_025.webp",
+          "title": "Покорная тень рядом"
+        },
+        {
+          "time": 206.7,
+          "src": "media/slides/ch01_026.webp",
+          "title": "Грубый разрыв"
+        },
+        {
+          "time": 212.1,
+          "src": "media/slides/ch01_027.webp",
+          "title": "Рыдающая Иза под дверью"
+        },
+        {
+          "time": 221.44,
+          "src": "media/slides/ch01_028.webp",
+          "title": "Животный ужас в кресле"
+        },
+        {
+          "time": 233.62,
+          "src": "media/slides/ch01_029.webp",
+          "title": "Увоз Изы в другой город"
+        },
+        {
+          "time": 238.06,
+          "src": "media/slides/ch01_030.webp",
+          "title": "Весь класс в летнем автобусе"
+        },
+        {
+          "time": 242.72,
+          "src": "media/slides/ch01_031.webp",
+          "title": "Побег в лес на восемь дней"
+        },
+        {
+          "time": 253.44,
+          "src": "media/slides/ch01_032.webp",
+          "title": "Бледная мама и Димка в реанимации"
+        },
+        {
+          "time": 265.84,
+          "src": "media/slides/ch01_033.webp",
+          "title": "Оживающие окна больницы"
+        },
+        {
+          "time": 271.06,
+          "src": "media/slides/ch01_034.webp",
+          "title": "Ночное пробуждение истины"
+        },
+        {
+          "time": 276.46,
+          "src": "media/slides/ch01_035.webp",
+          "title": "Сон о грибнице: подвижные корешки"
+        },
+        {
+          "time": 284.76,
+          "src": "media/slides/ch01_036.webp",
+          "title": "Паутина, которая пеленает сама"
+        },
+        {
+          "time": 290.4,
+          "src": "media/slides/ch01_037.webp",
+          "title": "Библиотека: открытая энциклопедия"
+        },
+        {
+          "time": 298.18,
+          "src": "media/slides/ch01_038.webp",
+          "title": "Отказ видеться с Димкой"
+        },
+        {
+          "time": 303.62,
+          "src": "media/slides/ch01_039.webp",
+          "title": "Школьный бойкот во главе со Жданом"
+        },
+        {
+          "time": 310.92,
+          "src": "media/slides/ch01_040.webp",
+          "title": "Отчаяние Ждана у стены"
+        },
+        {
+          "time": 321.6,
+          "src": "media/slides/ch01_041.webp",
+          "title": "Секунда искушения властью"
+        },
+        {
+          "time": 325.46,
+          "src": "media/slides/ch01_042.webp",
+          "title": "Ледяная вода на руках"
+        },
+        {
+          "time": 329.76,
+          "src": "media/slides/ch01_043.webp",
+          "title": "Слепая подземная сеть"
+        },
+        {
+          "time": 343.5,
+          "src": "media/slides/ch01_044.webp",
+          "title": "Паутина помимо воли"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_c03_ch01_0",
+          "shortsCode": "Круг 3",
+          "time": 146.62,
+          "question": "Почему дар Влада включается в тот момент, когда он заступается за слабого?",
+          "anchor": "Посмотрите на эту первую точку слома. Дар Влада просыпается не",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c04_ch01_1",
+          "shortsCode": "Круг 4",
+          "time": 329.96,
+          "question": "Почему обычная близость превращается в «грибницу» — и с какого момента человек перестаёт быть собой?",
+          "anchor": "В этом сне заключён весь ужас первой части романа. Почему",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        }
+      ],
+      "circles": []
+    },
+    {
+      "id": "ch02",
+      "number": 2,
+      "title": "Раздел 2. Мама и порог взрослой жизни",
+      "shortTitle": "Мама и порог взрослой жизни",
+      "duration": 340.14,
+      "audio": "media/chapters/ch02.flac",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch02_001.webp",
+          "title": "Зимнее утро и суровая реальность"
+        },
+        {
+          "time": 4.92,
+          "src": "media/slides/ch02_002.webp",
+          "title": "Холодный эксперимент на уроке географии"
+        },
+        {
+          "time": 16.64,
+          "src": "media/slides/ch02_003.webp",
+          "title": "«У тебя совсем нет совести»"
+        },
+        {
+          "time": 27.04,
+          "src": "media/slides/ch02_004.webp",
+          "title": "Димка проверяет всё на себе"
+        },
+        {
+          "time": 34.5,
+          "src": "media/slides/ch02_005.webp",
+          "title": "Хриплый голос в трубке"
+        },
+        {
+          "time": 41.74,
+          "src": "media/slides/ch02_006.webp",
+          "title": "Последний человек: приёмная мама"
+        },
+        {
+          "time": 48.06,
+          "src": "media/slides/ch02_007.webp",
+          "title": "Суп в тарелке с синей каймой"
+        },
+        {
+          "time": 60.46,
+          "src": "media/slides/ch02_008.webp",
+          "title": "Признание Влада на кухне"
+        },
+        {
+          "time": 70.56,
+          "src": "media/slides/ch02_009.webp",
+          "title": "Ложное облегчение у телевизора"
+        },
+        {
+          "time": 81.96,
+          "src": "media/slides/ch02_010.webp",
+          "title": "Неожиданная командировка мамы"
+        },
+        {
+          "time": 89.6,
+          "src": "media/slides/ch02_011.webp",
+          "title": "Междугородний звонок: «Ответьте Маковке»"
+        },
+        {
+          "time": 97.48,
+          "src": "media/slides/ch02_012.webp",
+          "title": "Атлас дорог и Дом малютки в Маковке"
+        },
+        {
+          "time": 107.06,
+          "src": "media/slides/ch02_013.webp",
+          "title": "Возвращение во влажном плаще"
+        },
+        {
+          "time": 114.52,
+          "src": "media/slides/ch02_014.webp",
+          "title": "Гробовое молчание за чаем"
+        },
+        {
+          "time": 124.94,
+          "src": "media/slides/ch02_015.webp",
+          "title": "Разговор на лестнице"
+        },
+        {
+          "time": 136.86,
+          "src": "media/slides/ch02_016.webp",
+          "title": "«Я хотела найти её… но она умерла»"
+        },
+        {
+          "time": 144.52,
+          "src": "media/slides/ch02_017.webp",
+          "title": "Тайная поездка в Маковку"
+        },
+        {
+          "time": 160.74,
+          "src": "media/slides/ch02_018.webp",
+          "title": "Любовь поверх страха"
+        },
+        {
+          "time": 176.22,
+          "src": "media/slides/ch02_019.webp",
+          "title": "Порог взрослости"
+        },
+        {
+          "time": 183.86,
+          "src": "media/slides/ch02_020.webp",
+          "title": "Договор с Димкой на выпускном рассвете"
+        },
+        {
+          "time": 197.64,
+          "src": "media/slides/ch02_021.webp",
+          "title": "Поезд в столицу и попутчица Агния"
+        },
+        {
+          "time": 209.58,
+          "src": "media/slides/ch02_022.webp",
+          "title": "Ледяная дистанция с Агнией"
+        },
+        {
+          "time": 218.56,
+          "src": "media/slides/ch02_023.webp",
+          "title": "Провал Агнии и сочинение Влада"
+        },
+        {
+          "time": 233.48,
+          "src": "media/slides/ch02_024.webp",
+          "title": "Зачисление и сладкая лесть профессора"
+        },
+        {
+          "time": 241.4,
+          "src": "media/slides/ch02_025.webp",
+          "title": "Побледневшая мама в вестибюле"
+        },
+        {
+          "time": 247.08,
+          "src": "media/slides/ch02_026.webp",
+          "title": "Таблетка валидола дрожащими пальцами"
+        },
+        {
+          "time": 253.22,
+          "src": "media/slides/ch02_027.webp",
+          "title": "Скамейка под грозой и газетный лист"
+        },
+        {
+          "time": 264.4,
+          "src": "media/slides/ch02_028.webp",
+          "title": "Весть о гибели Димки Шило"
+        },
+        {
+          "time": 274.44,
+          "src": "media/slides/ch02_029.webp",
+          "title": "Перелом: новые правила жизни"
+        },
+        {
+          "time": 283.08,
+          "src": "media/slides/ch02_030.webp",
+          "title": "Встреча с юной Анной в университете"
+        },
+        {
+          "time": 292.02,
+          "src": "media/slides/ch02_031.webp",
+          "title": "Прикосновение в коридоре и бегство"
+        },
+        {
+          "time": 305.6,
+          "src": "media/slides/ch02_032.webp",
+          "title": "Уход приёмной мамы"
+        },
+        {
+          "time": 313.3,
+          "src": "media/slides/ch02_033.webp",
+          "title": "«Я был с ней до последнего дня»"
+        },
+        {
+          "time": 326.2,
+          "src": "media/slides/ch02_034.webp",
+          "title": "Стена одиночества"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_c05_ch02_0",
+          "shortsCode": "Круг 5",
+          "time": 144.72,
+          "question": "Почему приёмная мама, любя Влада, едет искать администраторшу Дома малютки?",
+          "anchor": "Вот здесь роман бьёт в самое незащищённое место. Мама, которая",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        }
+      ],
+      "circles": []
+    },
+    {
+      "id": "ch03",
+      "number": 3,
+      "title": "Раздел 3. Отшельник, Гран-Грэм и письма Апреля",
+      "shortTitle": "Отшельник, Гран-Грэм и письма Апреля",
+      "duration": 387.7,
+      "audio": "media/chapters/ch03.flac",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch03_001.webp",
+          "title": "Четырнадцать лет спустя: система безопасности"
+        },
+        {
+          "time": 10.02,
+          "src": "media/slides/ch03_002.webp",
+          "title": "Год проводником на железной дороге"
+        },
+        {
+          "time": 17.78,
+          "src": "media/slides/ch03_003.webp",
+          "title": "Внутренний счётчик контактов"
+        },
+        {
+          "time": 29.8,
+          "src": "media/slides/ch03_004.webp",
+          "title": "Глухой дом на отшибе"
+        },
+        {
+          "time": 37.02,
+          "src": "media/slides/ch03_005.webp",
+          "title": "Безымянные гостиничные номера"
+        },
+        {
+          "time": 47.88,
+          "src": "media/slides/ch03_006.webp",
+          "title": "«Заячья манера» выживания"
+        },
+        {
+          "time": 58.52,
+          "src": "media/slides/ch03_007.webp",
+          "title": "Отказ от насилия или трусость?"
+        },
+        {
+          "time": 72.48,
+          "src": "media/slides/ch03_008.webp",
+          "title": "Хрупкость стены одиночества"
+        },
+        {
+          "time": 83.54,
+          "src": "media/slides/ch03_009.webp",
+          "title": "Прикосновение через бумагу"
+        },
+        {
+          "time": 98.54,
+          "src": "media/slides/ch03_010.webp",
+          "title": "Нелепая зелёная тряпичная игрушка"
+        },
+        {
+          "time": 103.74,
+          "src": "media/slides/ch03_011.webp",
+          "title": "Сказочный мир тролля Гран-Грэма"
+        },
+        {
+          "time": 118.88,
+          "src": "media/slides/ch03_012.webp",
+          "title": "Неожиданная слава и стопки книг"
+        },
+        {
+          "time": 129.64,
+          "src": "media/slides/ch03_013.webp",
+          "title": "Четырнадцать лет писем «Апреля»"
+        },
+        {
+          "time": 139.38,
+          "src": "media/slides/ch03_014.webp",
+          "title": "Первый конверт без марки"
+        },
+        {
+          "time": 149.26,
+          "src": "media/slides/ch03_015.webp",
+          "title": "Далёкая жизнь Анны"
+        },
+        {
+          "time": 164.4,
+          "src": "media/slides/ch03_016.webp",
+          "title": "Безопасное изображение на бумаге"
+        },
+        {
+          "time": 171.6,
+          "src": "media/slides/ch03_017.webp",
+          "title": "Зачем отшельнику сказки и письма?"
+        },
+        {
+          "time": 186.9,
+          "src": "media/slides/ch03_018.webp",
+          "title": "Экран текста вместо прикосновения"
+        },
+        {
+          "time": 201.6,
+          "src": "media/slides/ch03_019.webp",
+          "title": "Успех выманивает отшельника"
+        },
+        {
+          "time": 207.32,
+          "src": "media/slides/ch03_020.webp",
+          "title": "Раннее снежное утро на трассе"
+        },
+        {
+          "time": 213.51,
+          "src": "media/slides/ch03_021.webp",
+          "title": "Свет фар сквозь метель"
+        },
+        {
+          "time": 217.8,
+          "src": "media/slides/ch03_022.webp",
+          "title": "Красный автомобиль и лиса на обочине"
+        },
+        {
+          "time": 229.78,
+          "src": "media/slides/ch03_023.webp",
+          "title": "Снежинки на ресницах Анжелы"
+        },
+        {
+          "time": 234.32,
+          "src": "media/slides/ch03_024.webp",
+          "title": "Неудачный трос и приглашение в салон"
+        },
+        {
+          "time": 240.0,
+          "src": "media/slides/ch03_025.webp",
+          "title": "Запах мокрого меха в тесном салоне"
+        },
+        {
+          "time": 251.28,
+          "src": "media/slides/ch03_026.webp",
+          "title": "Два часа в полном молчании"
+        },
+        {
+          "time": 259.7,
+          "src": "media/slides/ch03_027.webp",
+          "title": "Шумный санаторий «Три Ручья»"
+        },
+        {
+          "time": 264.24,
+          "src": "media/slides/ch03_028.webp",
+          "title": "Издатели и сухая ладонь контакта"
+        },
+        {
+          "time": 276.02,
+          "src": "media/slides/ch03_029.webp",
+          "title": "Разговор в баре санатория"
+        },
+        {
+          "time": 285.82,
+          "src": "media/slides/ch03_030.webp",
+          "title": "Письмо Анне из номера перед банкетом"
+        },
+        {
+          "time": 299.98,
+          "src": "media/slides/ch03_031.webp",
+          "title": "Позолоченная карусель банкета"
+        },
+        {
+          "time": 310.98,
+          "src": "media/slides/ch03_032.webp",
+          "title": "Заглохший счётчик"
+        },
+        {
+          "time": 320.74,
+          "src": "media/slides/ch03_033.webp",
+          "title": "Синий свет фонарей и рой снежинок"
+        },
+        {
+          "time": 328.42,
+          "src": "media/slides/ch03_034.webp",
+          "title": "Тёплая рука под локтем"
+        },
+        {
+          "time": 334.98,
+          "src": "media/slides/ch03_035.webp",
+          "title": "Пьяная исповедь о тролле-подкидыше"
+        },
+        {
+          "time": 344.46,
+          "src": "media/slides/ch03_036.webp",
+          "title": "«Вы не похожи на жертву»"
+        },
+        {
+          "time": 354.8,
+          "src": "media/slides/ch03_037.webp",
+          "title": "Руки на рыжих плечах"
+        },
+        {
+          "time": 365.44,
+          "src": "media/slides/ch03_038.webp",
+          "title": "«Лиса… Я поймал лису… Прощайте»"
+        },
+        {
+          "time": 370.42,
+          "src": "media/slides/ch03_039.webp",
+          "title": "Иллюзия слабости без последствий"
+        },
+        {
+          "time": 377.89,
+          "src": "media/slides/ch03_040.webp",
+          "title": "Не он поймал лису"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_c06_ch03_0",
+          "shortsCode": "Круг 6",
+          "time": 58.72,
+          "question": "Спасает ли бегство: работает ли «заячья манера» Влада — прятаться и никого не касаться?",
+          "anchor": "Но давайте честно спросим себя: разве многолетнее уединение Влада —",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c07_ch03_1",
+          "shortsCode": "Круг 7",
+          "time": 171.8,
+          "question": "Зачем «человеку-наркотику» сказки и письма без ответа — может ли творчество заменить живое прикосновение?",
+          "anchor": "И здесь возникает один из самых тонких вопросов всей книги.",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        }
+      ],
+      "circles": []
+    },
+    {
+      "id": "ch04",
+      "number": 4,
+      "title": "Раздел 4. Лиса на снегу и капкан двойника",
+      "shortTitle": "Лиса на снегу и капкан двойника",
+      "duration": 382.68,
+      "audio": "media/chapters/ch04.flac",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch04_001.webp",
+          "title": "Расплавленный свинец в голове"
+        },
+        {
+          "time": 13.16,
+          "src": "media/slides/ch04_002.webp",
+          "title": "Проваленная встреча с читателями"
+        },
+        {
+          "time": 21.4,
+          "src": "media/slides/ch04_003.webp",
+          "title": "Боль обрывается в одну секунду"
+        },
+        {
+          "time": 29.18,
+          "src": "media/slides/ch04_004.webp",
+          "title": "Анжела в белом парике и тёмных очках"
+        },
+        {
+          "time": 39.74,
+          "src": "media/slides/ch04_005.webp",
+          "title": "Едва заметное касание локтя"
+        },
+        {
+          "time": 45.52,
+          "src": "media/slides/ch04_006.webp",
+          "title": "Бегство в холодную комнату"
+        },
+        {
+          "time": 61.04,
+          "src": "media/slides/ch04_007.webp",
+          "title": "Ночная «Скорая» в больницу"
+        },
+        {
+          "time": 69.16,
+          "src": "media/slides/ch04_008.webp",
+          "title": "Неделя под капельницами и побег из палаты"
+        },
+        {
+          "time": 79.78,
+          "src": "media/slides/ch04_009.webp",
+          "title": "Выпотрошенный ящик и сумочка в ванной"
+        },
+        {
+          "time": 87.16,
+          "src": "media/slides/ch04_010.webp",
+          "title": "Мучительная работа над книгой"
+        },
+        {
+          "time": 90.06,
+          "src": "media/slides/ch04_011.webp",
+          "title": "Гран-Грэм объясняет закон Долины Совести"
+        },
+        {
+          "time": 105.06,
+          "src": "media/slides/ch04_012.webp",
+          "title": "Материализованная невольная вина"
+        },
+        {
+          "time": 112.94,
+          "src": "media/slides/ch04_013.webp",
+          "title": "Короткий ответ тролля: «Увы»"
+        },
+        {
+          "time": 121.58,
+          "src": "media/slides/ch04_014.webp",
+          "title": "«Долину Совести Влад не прошёл бы и до половины»"
+        },
+        {
+          "time": 128.5,
+          "src": "media/slides/ch04_015.webp",
+          "title": "Визит Анжелы у ворот"
+        },
+        {
+          "time": 141.78,
+          "src": "media/slides/ch04_016.webp",
+          "title": "Через три дня: духота и чёрная тоска"
+        },
+        {
+          "time": 150.02,
+          "src": "media/slides/ch04_017.webp",
+          "title": "Леденящее озарение: она такая же"
+        },
+        {
+          "time": 160.76,
+          "src": "media/slides/ch04_018.webp",
+          "title": "Прикосновение ладоней на пороге"
+        },
+        {
+          "time": 169.6,
+          "src": "media/slides/ch04_019.webp",
+          "title": "Ужас попавшейся охотницы"
+        },
+        {
+          "time": 178.26,
+          "src": "media/slides/ch04_020.webp",
+          "title": "Бегство в аэропорт"
+        },
+        {
+          "time": 185.92,
+          "src": "media/slides/ch04_021.webp",
+          "title": "Звонок в кафе и кнопка отбоя"
+        },
+        {
+          "time": 196.42,
+          "src": "media/slides/ch04_022.webp",
+          "title": "Почему капкан сработал?"
+        },
+        {
+          "time": 224.36,
+          "src": "media/slides/ch04_023.webp",
+          "title": "Сданный билет и возвращение"
+        },
+        {
+          "time": 229.6,
+          "src": "media/slides/ch04_024.webp",
+          "title": "Купе поезда через зимнюю степь"
+        },
+        {
+          "time": 242.56,
+          "src": "media/slides/ch04_025.webp",
+          "title": "Тамбур: поиск настоящего мотива"
+        },
+        {
+          "time": 251.8,
+          "src": "media/slides/ch04_026.webp",
+          "title": "Ночная станция и исповедь Анжелы"
+        },
+        {
+          "time": 259.78,
+          "src": "media/slides/ch04_027.webp",
+          "title": "Нищий посёлок при пильне"
+        },
+        {
+          "time": 266.2,
+          "src": "media/slides/ch04_028.webp",
+          "title": "Хозяин пильни Барон"
+        },
+        {
+          "time": 273.88,
+          "src": "media/slides/ch04_029.webp",
+          "title": "Сырой погреб после бунта"
+        },
+        {
+          "time": 285.9,
+          "src": "media/slides/ch04_030.webp",
+          "title": "Семь месяцев за решёткой"
+        },
+        {
+          "time": 293.74,
+          "src": "media/slides/ch04_031.webp",
+          "title": "Побег на товарной платформе"
+        },
+        {
+          "time": 304.68,
+          "src": "media/slides/ch04_032.webp",
+          "title": "Гибель Барона после побега"
+        },
+        {
+          "time": 308.82,
+          "src": "media/slides/ch04_033.webp",
+          "title": "Удар наотмашь в купе"
+        },
+        {
+          "time": 316.48,
+          "src": "media/slides/ch04_034.webp",
+          "title": "Короткая ржавая цепь"
+        },
+        {
+          "time": 326.1,
+          "src": "media/slides/ch04_035.webp",
+          "title": "Попытка побега на рассветном полустанке"
+        },
+        {
+          "time": 334.52,
+          "src": "media/slides/ch04_036.webp",
+          "title": "Пистолет в кабинете Влада"
+        },
+        {
+          "time": 344.3,
+          "src": "media/slides/ch04_037.webp",
+          "title": "«Ты попалась, охотница»"
+        },
+        {
+          "time": 355.16,
+          "src": "media/slides/ch04_038.webp",
+          "title": "Сломанная чёрно-белая картина"
+        },
+        {
+          "time": 361.58,
+          "src": "media/slides/ch04_039.webp",
+          "title": "Спасённая жизнь Анны против упрёка Анжелы"
+        },
+        {
+          "time": 370.24,
+          "src": "media/slides/ch04_040.webp",
+          "title": "Правда Анжелы и рана Влада"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_c08_ch04_0",
+          "shortsCode": "Круг 8",
+          "time": 196.62,
+          "question": "Почему именно Влад попадает в капкан Анжелы — и почему «железное дерево» всё равно тянется к прикосновению?",
+          "anchor": "Стоп. Влад годами оттачивал технику одиночества, умел ускользать от прикосновений",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c09_ch04_1",
+          "shortsCode": "Круг 9",
+          "time": 355.36,
+          "question": "Права ли Анжела, когда обвиняет Влада в трусости — если его отказ реально спас Анне жизнь?",
+          "anchor": "Прошлое Анжелы ломает простую картину мира, где есть праведник и",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        }
+      ],
+      "circles": []
+    },
+    {
+      "id": "ch05",
+      "number": 5,
+      "title": "Раздел 5. Вальс скованных",
+      "shortTitle": "Вальс скованных",
+      "duration": 391.62,
+      "audio": "media/chapters/ch05.flac",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch05_001.webp",
+          "title": "Холодная война под одной крышей"
+        },
+        {
+          "time": 4.54,
+          "src": "media/slides/ch05_002.webp",
+          "title": "Мелкая месть и ошалевший почтальон"
+        },
+        {
+          "time": 19.48,
+          "src": "media/slides/ch05_003.webp",
+          "title": "Внезапное затишье вечером"
+        },
+        {
+          "time": 24.74,
+          "src": "media/slides/ch05_004.webp",
+          "title": "Операционный круг кухонной лампы"
+        },
+        {
+          "time": 32.85,
+          "src": "media/slides/ch05_005.webp",
+          "title": "Память о Димке и приёмной маме"
+        },
+        {
+          "time": 42.76,
+          "src": "media/slides/ch05_006.webp",
+          "title": "Ночной силуэт на пороге"
+        },
+        {
+          "time": 51.94,
+          "src": "media/slides/ch05_007.webp",
+          "title": "Исповедь до рассвета о первой любви"
+        },
+        {
+          "time": 64.6,
+          "src": "media/slides/ch05_008.webp",
+          "title": "Любовь, ставшая ненавистью"
+        },
+        {
+          "time": 74.24,
+          "src": "media/slides/ch05_009.webp",
+          "title": "«А такие, как мы?»"
+        },
+        {
+          "time": 89.68,
+          "src": "media/slides/ch05_010.webp",
+          "title": "Исполинский торговый центр"
+        },
+        {
+          "time": 101.92,
+          "src": "media/slides/ch05_011.webp",
+          "title": "Провокация с молодым охранником"
+        },
+        {
+          "time": 108.52,
+          "src": "media/slides/ch05_012.webp",
+          "title": "Взрыв на парковке у машины"
+        },
+        {
+          "time": 125.94,
+          "src": "media/slides/ch05_013.webp",
+          "title": "Выселение и война на истощение"
+        },
+        {
+          "time": 131.58,
+          "src": "media/slides/ch05_014.webp",
+          "title": "Бред и стеклянные статуи"
+        },
+        {
+          "time": 139.98,
+          "src": "media/slides/ch05_015.webp",
+          "title": "Ночной дождь на пороге"
+        },
+        {
+          "time": 151.98,
+          "src": "media/slides/ch05_016.webp",
+          "title": "Двести узлов в ванной гостиницы «Турист»"
+        },
+        {
+          "time": 159.98,
+          "src": "media/slides/ch05_017.webp",
+          "title": "Упрямство отчаяния"
+        },
+        {
+          "time": 164.68,
+          "src": "media/slides/ch05_018.webp",
+          "title": "Маникюрные ножницы и перемирие"
+        },
+        {
+          "time": 177.7,
+          "src": "media/slides/ch05_019.webp",
+          "title": "Вальс на счёт раз-два-три"
+        },
+        {
+          "time": 188.82,
+          "src": "media/slides/ch05_020.webp",
+          "title": "Полдень: синий полосатый автобус"
+        },
+        {
+          "time": 197.66,
+          "src": "media/slides/ch05_021.webp",
+          "title": "Стянутая перчатка и касание ладоней"
+        },
+        {
+          "time": 207.32,
+          "src": "media/slides/ch05_022.webp",
+          "title": "«Бессовестное счастье» и быстрый разрыв"
+        },
+        {
+          "time": 214.88,
+          "src": "media/slides/ch05_023.webp",
+          "title": "Вопрос к самой конструкции книги"
+        },
+        {
+          "time": 222.84,
+          "src": "media/slides/ch05_024.webp",
+          "title": "Костыли для слова любовь?"
+        },
+        {
+          "time": 242.1,
+          "src": "media/slides/ch05_025.webp",
+          "title": "Отражение сосен в лесной луже"
+        },
+        {
+          "time": 250.36,
+          "src": "media/slides/ch05_026.webp",
+          "title": "Откровенность Анжелы в лесу"
+        },
+        {
+          "time": 257.96,
+          "src": "media/slides/ch05_027.webp",
+          "title": "«Любить — значит нуждаться»"
+        },
+        {
+          "time": 270.34,
+          "src": "media/slides/ch05_028.webp",
+          "title": "Беспощадный ответ Влада"
+        },
+        {
+          "time": 280.12,
+          "src": "media/slides/ch05_029.webp",
+          "title": "Тихое «спасибо» на обочине"
+        },
+        {
+          "time": 287.06,
+          "src": "media/slides/ch05_030.webp",
+          "title": "Притча о ржавом железном дереве"
+        },
+        {
+          "time": 303.76,
+          "src": "media/slides/ch05_031.webp",
+          "title": "Пустота железных объятий"
+        },
+        {
+          "time": 311.94,
+          "src": "media/slides/ch05_032.webp",
+          "title": "Украденная записная книжка и бегство"
+        },
+        {
+          "time": 320.12,
+          "src": "media/slides/ch05_033.webp",
+          "title": "Восемь часов голодания в столице"
+        },
+        {
+          "time": 335.08,
+          "src": "media/slides/ch05_034.webp",
+          "title": "Полутьма прихожей: желание остаться"
+        },
+        {
+          "time": 351.2,
+          "src": "media/slides/ch05_035.webp",
+          "title": "Возвращение по ночной лестнице"
+        },
+        {
+          "time": 359.9,
+          "src": "media/slides/ch05_036.webp",
+          "title": "Пронзительный крик из тёмной ванной"
+        },
+        {
+          "time": 362.76,
+          "src": "media/slides/ch05_037.webp",
+          "title": "На грани черты"
+        },
+        {
+          "time": 375.38,
+          "src": "media/slides/ch05_038.webp",
+          "title": "Граница между любовью и зависимостью"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_c12_ch05_0",
+          "shortsCode": "Круг 12",
+          "time": 215.08,
+          "question": "Нужна ли вообще фантастика, чтобы двое ненавидящих друг друга людей годами не могли разойтись — или «узы» лишь костыли для слова «любовь»?",
+          "anchor": "На этом месте у самого трезвого зрителя возникает жёсткий вопрос",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c13_ch05_1",
+          "shortsCode": "Круг 13",
+          "time": 362.96,
+          "question": "Где в обычной жизни проходит граница между любовью и наркотической зависимостью?",
+          "anchor": "Влад презирает Анжелу, но в секунду прикосновения ловит себя на",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        }
+      ],
+      "circles": []
+    },
+    {
+      "id": "ch06",
+      "number": 6,
+      "title": "Раздел 6. Самосвал, Соник и встреча сквозь стекло",
+      "shortTitle": "Самосвал, Соник и встреча сквозь стекло",
+      "duration": 413.69,
+      "audio": "media/chapters/ch06.flac",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch06_001.webp",
+          "title": "Старичок с девятого этажа"
+        },
+        {
+          "time": 12.58,
+          "src": "media/slides/ch06_002.webp",
+          "title": "Дорога под дождём"
+        },
+        {
+          "time": 19.16,
+          "src": "media/slides/ch06_003.webp",
+          "title": "Грязный оранжевый самосвал в зеркале"
+        },
+        {
+          "time": 25.86,
+          "src": "media/slides/ch06_004.webp",
+          "title": "Удар тяжёлым бортом на повороте"
+        },
+        {
+          "time": 36.78,
+          "src": "media/slides/ch06_005.webp",
+          "title": "Осыпавшееся стекло и полёт к обрыву"
+        },
+        {
+          "time": 44.56,
+          "src": "media/slides/ch06_006.webp",
+          "title": "Рывок руля на ствол дерева"
+        },
+        {
+          "time": 50.34,
+          "src": "media/slides/ch06_007.webp",
+          "title": "Над обрывом: «Теперь ты мне веришь?»"
+        },
+        {
+          "time": 62.36,
+          "src": "media/slides/ch06_008.webp",
+          "title": "Частный детектив Захар Богорад"
+        },
+        {
+          "time": 78.82,
+          "src": "media/slides/ch06_009.webp",
+          "title": "Пухлая папка: биография-кладбище"
+        },
+        {
+          "time": 92.26,
+          "src": "media/slides/ch06_010.webp",
+          "title": "Первая тень: утренняя пробежка"
+        },
+        {
+          "time": 98.34,
+          "src": "media/slides/ch06_011.webp",
+          "title": "Телеведущий Егор Елистай"
+        },
+        {
+          "time": 104.34,
+          "src": "media/slides/ch06_012.webp",
+          "title": "Ярик Доний в светлом костюме"
+        },
+        {
+          "time": 108.76,
+          "src": "media/slides/ch06_013.webp",
+          "title": "Художник Самсон Ведрик"
+        },
+        {
+          "time": 113.38,
+          "src": "media/slides/ch06_014.webp",
+          "title": "«Осколки, трупы»"
+        },
+        {
+          "time": 121.7,
+          "src": "media/slides/ch06_015.webp",
+          "title": "Досье на столе перед Анжелой"
+        },
+        {
+          "time": 128.16,
+          "src": "media/slides/ch06_016.webp",
+          "title": "Задание Богораду: сохранить её живой"
+        },
+        {
+          "time": 137.5,
+          "src": "media/slides/ch06_017.webp",
+          "title": "Полёт в родной город к Анне"
+        },
+        {
+          "time": 144.6,
+          "src": "media/slides/ch06_018.webp",
+          "title": "Голос Анны по телефону спустя пятнадцать лет"
+        },
+        {
+          "time": 155.82,
+          "src": "media/slides/ch06_019.webp",
+          "title": "Непреклонная защита дистанции"
+        },
+        {
+          "time": 164.06,
+          "src": "media/slides/ch06_020.webp",
+          "title": "Ровно в шесть на вокзальной площади"
+        },
+        {
+          "time": 183.18,
+          "src": "media/slides/ch06_021.webp",
+          "title": "За стеклянной стеной зала ожидания"
+        },
+        {
+          "time": 193.56,
+          "src": "media/slides/ch06_022.webp",
+          "title": "В одном шаге сквозь толпу"
+        },
+        {
+          "time": 199.22,
+          "src": "media/slides/ch06_023.webp",
+          "title": "Щека у стекла и поднятый взгляд Анны"
+        },
+        {
+          "time": 207.88,
+          "src": "media/slides/ch06_024.webp",
+          "title": "«Сквозь стекло и сквозь толпу»"
+        },
+        {
+          "time": 216.68,
+          "src": "media/slides/ch06_025.webp",
+          "title": "Погасшая улыбка и медленный уход"
+        },
+        {
+          "time": 224.86,
+          "src": "media/slides/ch06_026.webp",
+          "title": "Ниточка писем и расписанная минута"
+        },
+        {
+          "time": 240.48,
+          "src": "media/slides/ch06_027.webp",
+          "title": "Спасение или скрытая власть?"
+        },
+        {
+          "time": 254.8,
+          "src": "media/slides/ch06_028.webp",
+          "title": "Катастрофа на пешеходном переходе"
+        },
+        {
+          "time": 270.64,
+          "src": "media/slides/ch06_029.webp",
+          "title": "«Её толкнули под машину»"
+        },
+        {
+          "time": 276.3,
+          "src": "media/slides/ch06_030.webp",
+          "title": "«Я её муж!» — в машине скорой"
+        },
+        {
+          "time": 284.82,
+          "src": "media/slides/ch06_031.webp",
+          "title": "Больничная палата и преданный врач"
+        },
+        {
+          "time": 301.98,
+          "src": "media/slides/ch06_032.webp",
+          "title": "«Надо… в другую больницу. Время идёт»"
+        },
+        {
+          "time": 313.2,
+          "src": "media/slides/ch06_033.webp",
+          "title": "Кочёвки из клиники в клинику"
+        },
+        {
+          "time": 322.72,
+          "src": "media/slides/ch06_034.webp",
+          "title": "Нападавший: Фрол Ведрик"
+        },
+        {
+          "time": 332.1,
+          "src": "media/slides/ch06_035.webp",
+          "title": "Нищая мастерская Соника"
+        },
+        {
+          "time": 342.18,
+          "src": "media/slides/ch06_036.webp",
+          "title": "Ревнивое вмешательство Фрола"
+        },
+        {
+          "time": 348.78,
+          "src": "media/slides/ch06_037.webp",
+          "title": "Сорок портретов в пустой мастерской"
+        },
+        {
+          "time": 358.66,
+          "src": "media/slides/ch06_038.webp",
+          "title": "Картины, ставшие золотыми россыпями"
+        },
+        {
+          "time": 367.3,
+          "src": "media/slides/ch06_039.webp",
+          "title": "Бегство Фрола по лестнице"
+        },
+        {
+          "time": 376.82,
+          "src": "media/slides/ch06_040.webp",
+          "title": "Луч фонаря: «запах лета и апельсинов»"
+        },
+        {
+          "time": 389.14,
+          "src": "media/slides/ch06_041.webp",
+          "title": "Порядочность перед лицом катастрофы"
+        },
+        {
+          "time": 399.94,
+          "src": "media/slides/ch06_042.webp",
+          "title": "Смысл порядочности, не спасающей от гибели"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_c10_ch06_0",
+          "shortsCode": "Круг 10",
+          "time": 225.06,
+          "question": "Если ты решил за любимого «ей будет лучше без меня» — это спасение или скрытая власть?",
+          "anchor": "Влад сберёг Анне семью и свободу, но сам годами держал",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c11_ch06_1",
+          "shortsCode": "Круг 11",
+          "time": 389.34,
+          "question": "Почему максимальная порядочность героя не спасает от катастрофы — и какой в ней тогда смысл?",
+          "anchor": "Влад кроток, порядочен, спасает врачей, не ищет ни власти, ни",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        }
+      ],
+      "circles": []
+    },
+    {
+      "id": "ch07",
+      "number": 7,
+      "title": "Раздел 7. Пустой Ярик и сыщик Богорад",
+      "shortTitle": "Пустой Ярик и сыщик Богорад",
+      "duration": 340.42,
+      "audio": "media/chapters/ch07.flac",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch07_001.webp",
+          "title": "Безлюдная свадьба без свидетелей"
+        },
+        {
+          "time": 14.3,
+          "src": "media/slides/ch07_002.webp",
+          "title": "Кочевая жизнь в трейлере"
+        },
+        {
+          "time": 23.3,
+          "src": "media/slides/ch07_003.webp",
+          "title": "Пятый роман и апрельская премьера"
+        },
+        {
+          "time": 31.08,
+          "src": "media/slides/ch07_004.webp",
+          "title": "Сполохи фотовспышек в фойе"
+        },
+        {
+          "time": 39.66,
+          "src": "media/slides/ch07_005.webp",
+          "title": "Анжела в свете софитов"
+        },
+        {
+          "time": 48.86,
+          "src": "media/slides/ch07_006.webp",
+          "title": "Влад в кресле перед экраном"
+        },
+        {
+          "time": 61.18,
+          "src": "media/slides/ch07_007.webp",
+          "title": "«Ты влюбил их без уз»"
+        },
+        {
+          "time": 78.04,
+          "src": "media/slides/ch07_008.webp",
+          "title": "Люди как медузы на стекле"
+        },
+        {
+          "time": 92.18,
+          "src": "media/slides/ch07_009.webp",
+          "title": "«Нас нет. Но каждому хочется быть»"
+        },
+        {
+          "time": 100.3,
+          "src": "media/slides/ch07_010.webp",
+          "title": "Имя на корешках книг"
+        },
+        {
+          "time": 109.24,
+          "src": "media/slides/ch07_011.webp",
+          "title": "Встреча с Агнией на лестнице"
+        },
+        {
+          "time": 120.44,
+          "src": "media/slides/ch07_012.webp",
+          "title": "Опасная догадка в ночном такси"
+        },
+        {
+          "time": 133.36,
+          "src": "media/slides/ch07_013.webp",
+          "title": "Хрупкое затишье: красное вино в номере"
+        },
+        {
+          "time": 145.14,
+          "src": "media/slides/ch07_014.webp",
+          "title": "Годовщина гибели Егора Елистая"
+        },
+        {
+          "time": 156.7,
+          "src": "media/slides/ch07_015.webp",
+          "title": "Бегство на поезд"
+        },
+        {
+          "time": 163.1,
+          "src": "media/slides/ch07_016.webp",
+          "title": "Сумерки за окном купе"
+        },
+        {
+          "time": 174.2,
+          "src": "media/slides/ch07_017.webp",
+          "title": "Попытка спрятаться от проклятия"
+        },
+        {
+          "time": 186.52,
+          "src": "media/slides/ch07_018.webp",
+          "title": "Нищета в парке и слом"
+        },
+        {
+          "time": 197.02,
+          "src": "media/slides/ch07_019.webp",
+          "title": "Охота на Ярика Дония на дорогом пляже"
+        },
+        {
+          "time": 209.66,
+          "src": "media/slides/ch07_020.webp",
+          "title": "Девять месяцев пустого брака"
+        },
+        {
+          "time": 219.48,
+          "src": "media/slides/ch07_021.webp",
+          "title": "Тошнотворный кошмар огромного зала"
+        },
+        {
+          "time": 226.0,
+          "src": "media/slides/ch07_022.webp",
+          "title": "Контраст с погибшим Соником"
+        },
+        {
+          "time": 240.12,
+          "src": "media/slides/ch07_023.webp",
+          "title": "«Он единственный не умер. Он рехнулся»"
+        },
+        {
+          "time": 254.14,
+          "src": "media/slides/ch07_024.webp",
+          "title": "Другой пример выживания: Захар Богорад"
+        },
+        {
+          "time": 266.73,
+          "src": "media/slides/ch07_025.webp",
+          "title": "Одиннадцать встреч и зашкаливший счётчик"
+        },
+        {
+          "time": 277.36,
+          "src": "media/slides/ch07_026.webp",
+          "title": "Трезвая дистанция и верность себе"
+        },
+        {
+          "time": 301.76,
+          "src": "media/slides/ch07_027.webp",
+          "title": "Гибель живого и иммунитет пустоты"
+        },
+        {
+          "time": 313.28,
+          "src": "media/slides/ch07_028.webp",
+          "title": "Выжившие: Богорад, Агния и Иза"
+        },
+        {
+          "time": 320.88,
+          "src": "media/slides/ch07_029.webp",
+          "title": "Цена ранимости и цена пустоты"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_c16_ch07_0",
+          "shortsCode": "Круг 16",
+          "time": 301.96,
+          "question": "Почему от уз Анжелы выживает «пустой» Ярик Доний, а Богорад, Иза и Агния вообще уходят живыми?",
+          "anchor": "Живой и способный любить художник Соник погибает, а пустой Ярик",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        }
+      ],
+      "circles": []
+    },
+    {
+      "id": "ch08",
+      "number": 8,
+      "title": "Раздел 8. Депрессия и ледяное Никогда",
+      "shortTitle": "Депрессия и ледяное Никогда",
+      "duration": 380.87,
+      "audio": "media/chapters/ch08.flac",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch08_001.webp",
+          "title": "Бесконечная череда отелей и переездов"
+        },
+        {
+          "time": 12.92,
+          "src": "media/slides/ch08_002.webp",
+          "title": "Пёстрая суета вокруг писателя"
+        },
+        {
+          "time": 22.2,
+          "src": "media/slides/ch08_003.webp",
+          "title": "Равноправие перед узами"
+        },
+        {
+          "time": 34.74,
+          "src": "media/slides/ch08_004.webp",
+          "title": "Восхитительное одиночество в толпе"
+        },
+        {
+          "time": 45.42,
+          "src": "media/slides/ch08_005.webp",
+          "title": "Творческая смерть и пустой экран"
+        },
+        {
+          "time": 55.62,
+          "src": "media/slides/ch08_006.webp",
+          "title": "Тряпичный Гран-Грэм перед монитором"
+        },
+        {
+          "time": 67.84,
+          "src": "media/slides/ch08_007.webp",
+          "title": "Злобные рецензии и внутренняя глухота"
+        },
+        {
+          "time": 82.88,
+          "src": "media/slides/ch08_008.webp",
+          "title": "Выпотрошенная пустота внутри"
+        },
+        {
+          "time": 89.62,
+          "src": "media/slides/ch08_009.webp",
+          "title": "Единственное короткое письмо от Анны"
+        },
+        {
+          "time": 105.58,
+          "src": "media/slides/ch08_010.webp",
+          "title": "Десятки неотправленных писем"
+        },
+        {
+          "time": 111.04,
+          "src": "media/slides/ch08_011.webp",
+          "title": "Тайная весточка от Захара Богорада"
+        },
+        {
+          "time": 119.02,
+          "src": "media/slides/ch08_012.webp",
+          "title": "Пустые архивы Маковки"
+        },
+        {
+          "time": 133.18,
+          "src": "media/slides/ch08_013.webp",
+          "title": "Люди, тянущиеся к теплу и славе"
+        },
+        {
+          "time": 143.22,
+          "src": "media/slides/ch08_014.webp",
+          "title": "Что человек получает в обмен на свободу?"
+        },
+        {
+          "time": 164.7,
+          "src": "media/slides/ch08_015.webp",
+          "title": "Анжела читает мемуары правителей"
+        },
+        {
+          "time": 175.72,
+          "src": "media/slides/ch08_016.webp",
+          "title": "Мир как пирамидка из кубиков"
+        },
+        {
+          "time": 190.32,
+          "src": "media/slides/ch08_017.webp",
+          "title": "«Страна Справедливости» и ирония Влада"
+        },
+        {
+          "time": 211.14,
+          "src": "media/slides/ch08_018.webp",
+          "title": "Иллюзия перерождения"
+        },
+        {
+          "time": 221.6,
+          "src": "media/slides/ch08_019.webp",
+          "title": "Ночной шёпот под ущербной луной"
+        },
+        {
+          "time": 232.76,
+          "src": "media/slides/ch08_020.webp",
+          "title": "Уроки кукловода Егора Елистая"
+        },
+        {
+          "time": 243.78,
+          "src": "media/slides/ch08_021.webp",
+          "title": "«Подсыпать в водопровод наркотик»"
+        },
+        {
+          "time": 256.22,
+          "src": "media/slides/ch08_022.webp",
+          "title": "Шаг с пятнадцатого этажа"
+        },
+        {
+          "time": 268.82,
+          "src": "media/slides/ch08_023.webp",
+          "title": "Удар по святыне Влада: «Ты побоялся»"
+        },
+        {
+          "time": 286.54,
+          "src": "media/slides/ch08_024.webp",
+          "title": "«Люди очень часто друг от друга зависят!»"
+        },
+        {
+          "time": 299.64,
+          "src": "media/slides/ch08_025.webp",
+          "title": "Выход из депрессии"
+        },
+        {
+          "time": 315.76,
+          "src": "media/slides/ch08_026.webp",
+          "title": "Короткий миг семейного согласия"
+        },
+        {
+          "time": 322.48,
+          "src": "media/slides/ch08_027.webp",
+          "title": "«Почему бы нам не подумать о ребёнке»"
+        },
+        {
+          "time": 331.16,
+          "src": "media/slides/ch08_028.webp",
+          "title": "Тяжёлое долгое молчание"
+        },
+        {
+          "time": 334.3,
+          "src": "media/slides/ch08_029.webp",
+          "title": "«Давай об этом больше не говорить…»"
+        },
+        {
+          "time": 347.4,
+          "src": "media/slides/ch08_030.webp",
+          "title": "«Никогда» — захлопнувшаяся дверь"
+        },
+        {
+          "time": 354.28,
+          "src": "media/slides/ch08_031.webp",
+          "title": "Самый жёсткий запрет романа"
+        },
+        {
+          "time": 363.0,
+          "src": "media/slides/ch08_032.webp",
+          "title": "Перерезанная последняя нить"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_c14_ch08_0",
+          "shortsCode": "Круг 14",
+          "time": 133.38,
+          "question": "Почему люди сами тянутся в рабство — чем «узы» соблазнительны для тех, кто в них попадает?",
+          "anchor": "Вокруг Влада и Анжелы снова и снова собираются люди, жадно",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c19_ch08_1",
+          "shortsCode": "Круг 19",
+          "time": 354.48,
+          "question": "Имеет ли «иной» право на ребёнка — и почему Влад в ужасе обрывает разговор о продолжении рода?",
+          "anchor": "Именно вопрос о ребёнке вызывает у Влада самый жёсткий, безапелляционный",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        }
+      ],
+      "circles": []
+    },
+    {
+      "id": "ch09",
+      "number": 9,
+      "title": "Раздел 9. Подводный Замок и власть над миром",
+      "shortTitle": "Подводный Замок и власть над миром",
+      "duration": 362.0,
+      "audio": "media/chapters/ch09.flac",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch09_001.webp",
+          "title": "Залитый светом номер отеля"
+        },
+        {
+          "time": 5.22,
+          "src": "media/slides/ch09_002.webp",
+          "title": "Белый прямоугольник визитки миллиардера"
+        },
+        {
+          "time": 16.54,
+          "src": "media/slides/ch09_003.webp",
+          "title": "Приглашение в маленькое королевство"
+        },
+        {
+          "time": 26.98,
+          "src": "media/slides/ch09_004.webp",
+          "title": "Восьмилетний Артур и сказки о Гран-Грэме"
+        },
+        {
+          "time": 32.54,
+          "src": "media/slides/ch09_005.webp",
+          "title": "Знакомая тревога в груди Влада"
+        },
+        {
+          "time": 39.04,
+          "src": "media/slides/ch09_006.webp",
+          "title": "Взломанный компьютер и письма к Анне"
+        },
+        {
+          "time": 45.76,
+          "src": "media/slides/ch09_007.webp",
+          "title": "«Ты лев с душой кролика»"
+        },
+        {
+          "time": 54.82,
+          "src": "media/slides/ch09_008.webp",
+          "title": "«Я не жалею о том, что сделал»"
+        },
+        {
+          "time": 61.64,
+          "src": "media/slides/ch09_009.webp",
+          "title": "Субботний вечер у моря и старинная галера"
+        },
+        {
+          "time": 73.2,
+          "src": "media/slides/ch09_010.webp",
+          "title": "Прозрачный лифт под уровень прибоя"
+        },
+        {
+          "time": 86.04,
+          "src": "media/slides/ch09_011.webp",
+          "title": "Подводный Замок из стекла и камня"
+        },
+        {
+          "time": 91.04,
+          "src": "media/slides/ch09_012.webp",
+          "title": "Подводное шоу за стеной стекла"
+        },
+        {
+          "time": 101.32,
+          "src": "media/slides/ch09_013.webp",
+          "title": "Аквариум с черепом и монетами"
+        },
+        {
+          "time": 107.3,
+          "src": "media/slides/ch09_014.webp",
+          "title": "Прозрачная рыба с шестерёнками внутри"
+        },
+        {
+          "time": 122.32,
+          "src": "media/slides/ch09_015.webp",
+          "title": "Появление восьмилетнего Артура"
+        },
+        {
+          "time": 134.64,
+          "src": "media/slides/ch09_016.webp",
+          "title": "«Вы… правда это вы?»"
+        },
+        {
+          "time": 143.82,
+          "src": "media/slides/ch09_017.webp",
+          "title": "Разговор о Гран-Грэме с ребёнком"
+        },
+        {
+          "time": 154.78,
+          "src": "media/slides/ch09_018.webp",
+          "title": "Детская ладонь на подлокотнике"
+        },
+        {
+          "time": 160.64,
+          "src": "media/slides/ch09_019.webp",
+          "title": "Анжела касается ладони миллиардера"
+        },
+        {
+          "time": 173.66,
+          "src": "media/slides/ch09_020.webp",
+          "title": "Инструмент власти под водой"
+        },
+        {
+          "time": 187.72,
+          "src": "media/slides/ch09_021.webp",
+          "title": "Опаснее Человека-невидимки"
+        },
+        {
+          "time": 206.44,
+          "src": "media/slides/ch09_022.webp",
+          "title": "Ночное предупреждение: «Мы опасны для мальчика»"
+        },
+        {
+          "time": 218.04,
+          "src": "media/slides/ch09_023.webp",
+          "title": "Ослеплённый шёпот о властелине мира"
+        },
+        {
+          "time": 225.74,
+          "src": "media/slides/ch09_024.webp",
+          "title": "Утренний монолог о «Стране справедливости»"
+        },
+        {
+          "time": 244.7,
+          "src": "media/slides/ch09_025.webp",
+          "title": "Мечта о громкой славе"
+        },
+        {
+          "time": 250.6,
+          "src": "media/slides/ch09_026.webp",
+          "title": "Ультиматум Влада: уеду и умрём оба"
+        },
+        {
+          "time": 263.88,
+          "src": "media/slides/ch09_027.webp",
+          "title": "Побледневшая Анжела понимает, что он не блефует"
+        },
+        {
+          "time": 267.02,
+          "src": "media/slides/ch09_028.webp",
+          "title": "Совесть без награды свыше"
+        },
+        {
+          "time": 281.8,
+          "src": "media/slides/ch09_029.webp",
+          "title": "Власть во благо, отнимающая свободу"
+        },
+        {
+          "time": 299.08,
+          "src": "media/slides/ch09_030.webp",
+          "title": "Роковая щепетильность и письмо Богораду"
+        },
+        {
+          "time": 309.99,
+          "src": "media/slides/ch09_031.webp",
+          "title": "Страховочное письмо Анне с адресом Богорада"
+        },
+        {
+          "time": 320.06,
+          "src": "media/slides/ch09_032.webp",
+          "title": "Доверие Анжеле: поиски дома"
+        },
+        {
+          "time": 324.8,
+          "src": "media/slides/ch09_033.webp",
+          "title": "Воскресное шоссе и дым костров"
+        },
+        {
+          "time": 330.38,
+          "src": "media/slides/ch09_034.webp",
+          "title": "Пять вечера в лесополосе: термос и мята"
+        },
+        {
+          "time": 341.96,
+          "src": "media/slides/ch09_035.webp",
+          "title": "«Давай всё-таки станем друзьями, а?»"
+        },
+        {
+          "time": 354.34,
+          "src": "media/slides/ch09_036.webp",
+          "title": "Падающая на траву чашечка кофе"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_c15_ch09_0",
+          "shortsCode": "Круг 15",
+          "time": 173.86,
+          "question": "Большой дар и бегство от власти: чем Анжела и Влад отличаются от Гриффина — и от «человека-магнита» Кости Жмуркина?",
+          "anchor": "Остановимся в этом стеклянном зале под водой. В руках у",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c18_ch09_1",
+          "shortsCode": "Круг 18",
+          "time": 267.22,
+          "question": "На чём держится совесть, если сверху нет ни Бога, ни награды — и почему «власть во благо» всегда оборачивается насилием?",
+          "anchor": "Влад — человек без религиозной опоры, без обещанной награды свыше.",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        }
+      ],
+      "circles": []
+    },
+    {
+      "id": "ch10",
+      "number": 10,
+      "title": "Раздел 10. Камера на турбазе и последний спор",
+      "shortTitle": "Камера на турбазе и последний спор",
+      "duration": 345.21,
+      "audio": "media/chapters/ch10.flac",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch10_001.webp",
+          "title": "Пробуждение в полуподвале лесной турбазы"
+        },
+        {
+          "time": 6.8,
+          "src": "media/slides/ch10_002.webp",
+          "title": "Ржавые решётки и охранник за дверью"
+        },
+        {
+          "time": 19.8,
+          "src": "media/slides/ch10_003.webp",
+          "title": "Обещание золотой клетки"
+        },
+        {
+          "time": 34.02,
+          "src": "media/slides/ch10_004.webp",
+          "title": "Алиби для всех: Богорада и Артура"
+        },
+        {
+          "time": 41.14,
+          "src": "media/slides/ch10_005.webp",
+          "title": "«И четвёртого. И ребёнка»"
+        },
+        {
+          "time": 51.64,
+          "src": "media/slides/ch10_006.webp",
+          "title": "Возвращение Анжелы через три дня"
+        },
+        {
+          "time": 62.06,
+          "src": "media/slides/ch10_007.webp",
+          "title": "Ножичек для лимона и звонок Богораду"
+        },
+        {
+          "time": 66.88,
+          "src": "media/slides/ch10_008.webp",
+          "title": "Укус, рывок охраны и удар о стену"
+        },
+        {
+          "time": 75.6,
+          "src": "media/slides/ch10_009.webp",
+          "title": "Наручники у батареи и перевязанное горло"
+        },
+        {
+          "time": 88.26,
+          "src": "media/slides/ch10_010.webp",
+          "title": "«Хозяйка мира» против «ты будешь покойницей»"
+        },
+        {
+          "time": 102.55,
+          "src": "media/slides/ch10_011.webp",
+          "title": "Ресторанный ужин как дрессировка"
+        },
+        {
+          "time": 116.84,
+          "src": "media/slides/ch10_012.webp",
+          "title": "Отчаянная попытка ночью в куртке"
+        },
+        {
+          "time": 127.66,
+          "src": "media/slides/ch10_013.webp",
+          "title": "Камера-карцер, обитая жёлтым поролоном"
+        },
+        {
+          "time": 147.0,
+          "src": "media/slides/ch10_014.webp",
+          "title": "Круглое окошко-иллюминатор и след на шее"
+        },
+        {
+          "time": 155.8,
+          "src": "media/slides/ch10_015.webp",
+          "title": "Кризис сомнений: дракон над пустым сундуком"
+        },
+        {
+          "time": 167.37,
+          "src": "media/slides/ch10_016.webp",
+          "title": "Сон: летний город и сетка апельсинов"
+        },
+        {
+          "time": 177.16,
+          "src": "media/slides/ch10_017.webp",
+          "title": "«Откуда? У него их нет…»"
+        },
+        {
+          "time": 181.74,
+          "src": "media/slides/ch10_018.webp",
+          "title": "На самом дне: чистота или власть"
+        },
+        {
+          "time": 198.46,
+          "src": "media/slides/ch10_019.webp",
+          "title": "Есть ли третий путь?"
+        },
+        {
+          "time": 217.74,
+          "src": "media/slides/ch10_020.webp",
+          "title": "Четвёртый день: зверь в клетке"
+        },
+        {
+          "time": 223.42,
+          "src": "media/slides/ch10_021.webp",
+          "title": "Отражение в круглом стекле иллюминатора"
+        },
+        {
+          "time": 228.92,
+          "src": "media/slides/ch10_022.webp",
+          "title": "Силуэт Анжелы за стеклом"
+        },
+        {
+          "time": 234.54,
+          "src": "media/slides/ch10_023.webp",
+          "title": "Монолог шёпотом у самого стекла"
+        },
+        {
+          "time": 241.16,
+          "src": "media/slides/ch10_024.webp",
+          "title": "«Меня не купить, не напугать, не уговорить»"
+        },
+        {
+          "time": 253.04,
+          "src": "media/slides/ch10_025.webp",
+          "title": "«Ты мне противна»"
+        },
+        {
+          "time": 258.22,
+          "src": "media/slides/ch10_026.webp",
+          "title": "«Открой дверь! Слышишь?»"
+        },
+        {
+          "time": 265.84,
+          "src": "media/slides/ch10_027.webp",
+          "title": "Два подкидыша с одним даром"
+        },
+        {
+          "time": 275.82,
+          "src": "media/slides/ch10_028.webp",
+          "title": "Мама против Барона: откуда берётся совесть?"
+        },
+        {
+          "time": 291.58,
+          "src": "media/slides/ch10_029.webp",
+          "title": "Грохот в коридоре и выстрел"
+        },
+        {
+          "time": 300.36,
+          "src": "media/slides/ch10_030.webp",
+          "title": "Медленно открывающаяся дверь"
+        },
+        {
+          "time": 303.42,
+          "src": "media/slides/ch10_031.webp",
+          "title": "Анна на пороге камеры"
+        },
+        {
+          "time": 313.34,
+          "src": "media/slides/ch10_032.webp",
+          "title": "Сломленная Анжела на полу и Захар Богорад"
+        },
+        {
+          "time": 322.38,
+          "src": "media/slides/ch10_033.webp",
+          "title": "Друг и любимая, пришедшие без уз"
+        },
+        {
+          "time": 332.61,
+          "src": "media/slides/ch10_034.webp",
+          "title": "Злобное письмо и адрес из письма «Апреля»"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_c20_ch10_0",
+          "shortsCode": "Круг 20",
+          "time": 181.94,
+          "question": "Неразрешимое противоречие: бежать от дара и не жить — или взять власть и сломать чужую волю?",
+          "anchor": "Мы стоим на самом дне романа — перед стеной, которую",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c17_ch10_1",
+          "shortsCode": "Круг 17",
+          "time": 266.04,
+          "question": "Откуда берётся совесть у «грибницы» — и почему у Анжелы был «шанс стать человеком»?",
+          "anchor": "Вслушаемся в эту фразу — про шанс стать человеком. По",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        }
+      ],
+      "circles": []
+    },
+    {
+      "id": "ch11",
+      "number": 11,
+      "title": "Раздел 11. Выстрел и солнечный круг",
+      "shortTitle": "Выстрел и солнечный круг",
+      "duration": 368.4,
+      "audio": "media/chapters/ch11.flac",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch11_001.webp",
+          "title": "Шаг за порог поролоновой камеры"
+        },
+        {
+          "time": 6.36,
+          "src": "media/slides/ch11_002.webp",
+          "title": "«Владка. Привет» — удержанная рука"
+        },
+        {
+          "time": 20.08,
+          "src": "media/slides/ch11_003.webp",
+          "title": "Многолетний запрет на близость"
+        },
+        {
+          "time": 29.62,
+          "src": "media/slides/ch11_004.webp",
+          "title": "Анжела поднимается по стене"
+        },
+        {
+          "time": 37.86,
+          "src": "media/slides/ch11_005.webp",
+          "title": "Полшага, изменившие финал"
+        },
+        {
+          "time": 51.98,
+          "src": "media/slides/ch11_006.webp",
+          "title": "Быстрое касание плеча Влада"
+        },
+        {
+          "time": 63.8,
+          "src": "media/slides/ch11_007.webp",
+          "title": "Ничего не происходит"
+        },
+        {
+          "time": 70.38,
+          "src": "media/slides/ch11_008.webp",
+          "title": "Тишина коридора и удаляющиеся шаги"
+        },
+        {
+          "time": 84.52,
+          "src": "media/slides/ch11_009.webp",
+          "title": "Поворот и маленький чёрный пистолет"
+        },
+        {
+          "time": 93.22,
+          "src": "media/slides/ch11_010.webp",
+          "title": "Влад закрывает собой Анну"
+        },
+        {
+          "time": 102.6,
+          "src": "media/slides/ch11_011.webp",
+          "title": "Мгновенное понимание окончательного поражения"
+        },
+        {
+          "time": 118.6,
+          "src": "media/slides/ch11_012.webp",
+          "title": "Улыбка боли и злорадства"
+        },
+        {
+          "time": 133.72,
+          "src": "media/slides/ch11_013.webp",
+          "title": "Пистолет у собственного виска"
+        },
+        {
+          "time": 137.58,
+          "src": "media/slides/ch11_014.webp",
+          "title": "Тихий выстрел и взметнувшиеся волосы"
+        },
+        {
+          "time": 146.26,
+          "src": "media/slides/ch11_015.webp",
+          "title": "Последний акт власти и приговор"
+        },
+        {
+          "time": 165.62,
+          "src": "media/slides/ch11_016.webp",
+          "title": "Влад крепко уводит Анну из коридора"
+        },
+        {
+          "time": 174.12,
+          "src": "media/slides/ch11_017.webp",
+          "title": "Выход на ослепительный весенний свет"
+        },
+        {
+          "time": 179.56,
+          "src": "media/slides/ch11_018.webp",
+          "title": "Одуванчики, цветущий каштан и сирень"
+        },
+        {
+          "time": 189.5,
+          "src": "media/slides/ch11_019.webp",
+          "title": "Первое объятие Влада и Анны"
+        },
+        {
+          "time": 193.08,
+          "src": "media/slides/ch11_020.webp",
+          "title": "«Свободен. Свободен»"
+        },
+        {
+          "time": 208.52,
+          "src": "media/slides/ch11_021.webp",
+          "title": "«Никого не успеет уже привязать»"
+        },
+        {
+          "time": 224.18,
+          "src": "media/slides/ch11_022.webp",
+          "title": "Свобода огромная, как купол и небо"
+        },
+        {
+          "time": 241.9,
+          "src": "media/slides/ch11_023.webp",
+          "title": "Парадокс светлой скорби"
+        },
+        {
+          "time": 259.46,
+          "src": "media/slides/ch11_024.webp",
+          "title": "Свобода рядом со смертным приговором"
+        },
+        {
+          "time": 278.16,
+          "src": "media/slides/ch11_025.webp",
+          "title": "Возвращение на минуту назад в коридор"
+        },
+        {
+          "time": 290.36,
+          "src": "media/slides/ch11_026.webp",
+          "title": "Жёсткий закон без чудес"
+        },
+        {
+          "time": 302.52,
+          "src": "media/slides/ch11_027.webp",
+          "title": "Первая зацепка: холодное касание плеча"
+        },
+        {
+          "time": 316.62,
+          "src": "media/slides/ch11_028.webp",
+          "title": "Вторая зацепка: длинная исповедь от первого лица"
+        },
+        {
+          "time": 326.4,
+          "src": "media/slides/ch11_029.webp",
+          "title": "Третья зацепка: судьба Анны в объятии"
+        },
+        {
+          "time": 339.58,
+          "src": "media/slides/ch11_030.webp",
+          "title": "Выжил ли Влад на самом деле?"
+        },
+        {
+          "time": 357.74,
+          "src": "media/slides/ch11_031.webp",
+          "title": "Две версии финала"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_c21_ch11_0",
+          "shortsCode": "Круг 21",
+          "time": 242.1,
+          "question": "Почему свобода обнять любимую приходит к Владу только вместе со смертным приговором?",
+          "anchor": "Поразительный парадокс: сцена, в которой герой уверен в своей скорой",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c22_ch11_1",
+          "shortsCode": "Круг 22",
+          "time": 339.78,
+          "question": "Выжил ли Влад на самом деле — и что меняется в смысле романа, если узы порвались до выстрела?",
+          "anchor": "Выжил ли Влад на самом деле — неужели предельное отвращение",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        }
+      ],
+      "circles": []
+    },
+    {
+      "id": "ch12",
+      "number": 12,
+      "title": "Раздел 12. После книги: почему Долина Совести не отпускает",
+      "shortTitle": "После книги: почему Долина Совести не отпускает",
+      "duration": 346.75,
+      "audio": "media/chapters/ch12.flac",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch12_001.webp",
+          "title": "После весеннего солнечного круга"
+        },
+        {
+          "time": 9.96,
+          "src": "media/slides/ch12_002.webp",
+          "title": "Четвёртый участник: сам читатель"
+        },
+        {
+          "time": 14.42,
+          "src": "media/slides/ch12_003.webp",
+          "title": "Тонко настроенный прибор"
+        },
+        {
+          "time": 25.12,
+          "src": "media/slides/ch12_004.webp",
+          "title": "Ловушка для внимания читателя"
+        },
+        {
+          "time": 29.22,
+          "src": "media/slides/ch12_005.webp",
+          "title": "Улики детства: Кукушка и Иза"
+        },
+        {
+          "time": 41.38,
+          "src": "media/slides/ch12_006.webp",
+          "title": "Димка в реанимации и сон о грибнице"
+        },
+        {
+          "time": 45.78,
+          "src": "media/slides/ch12_007.webp",
+          "title": "Сознание бросается на помощь герою"
+        },
+        {
+          "time": 52.9,
+          "src": "media/slides/ch12_008.webp",
+          "title": "Перебор выходов: глушь, врачи, письма"
+        },
+        {
+          "time": 62.76,
+          "src": "media/slides/ch12_009.webp",
+          "title": "Каждая дверца закрывается одна за другой"
+        },
+        {
+          "time": 66.72,
+          "src": "media/slides/ch12_010.webp",
+          "title": "Поиск лазейки при повторном чтении"
+        },
+        {
+          "time": 73.1,
+          "src": "media/slides/ch12_011.webp",
+          "title": "Неотпускающая задача"
+        },
+        {
+          "time": 83.16,
+          "src": "media/slides/ch12_012.webp",
+          "title": "Незакрытая цель без рабочего плана"
+        },
+        {
+          "time": 99.56,
+          "src": "media/slides/ch12_013.webp",
+          "title": "Телесное переживание книги"
+        },
+        {
+          "time": 114.22,
+          "src": "media/slides/ch12_014.webp",
+          "title": "Пауза, чтобы перевести дыхание"
+        },
+        {
+          "time": 127.26,
+          "src": "media/slides/ch12_015.webp",
+          "title": "«Каждый день в толпе — и восхитительно одинок»"
+        },
+        {
+          "time": 136.04,
+          "src": "media/slides/ch12_016.webp",
+          "title": "Стык двух чувств: тяга к кругу и страх навредить"
+        },
+        {
+          "time": 151.1,
+          "src": "media/slides/ch12_017.webp",
+          "title": "«Без меня близким безопаснее»"
+        },
+        {
+          "time": 157.24,
+          "src": "media/slides/ch12_018.webp",
+          "title": "Предельное изгнание"
+        },
+        {
+          "time": 167.96,
+          "src": "media/slides/ch12_019.webp",
+          "title": "Древний страх стать опасным для своей стаи"
+        },
+        {
+          "time": 180.6,
+          "src": "media/slides/ch12_020.webp",
+          "title": "Расколотая судьба романа"
+        },
+        {
+          "time": 200.74,
+          "src": "media/slides/ch12_021.webp",
+          "title": "Книга, которую боятся перечитывать"
+        },
+        {
+          "time": 207.48,
+          "src": "media/slides/ch12_022.webp",
+          "title": "Точка спора: приход Анжелы"
+        },
+        {
+          "time": 221.14,
+          "src": "media/slides/ch12_023.webp",
+          "title": "Неснятая экранизация"
+        },
+        {
+          "time": 233.9,
+          "src": "media/slides/ch12_024.webp",
+          "title": "Тишина, монолог и письма «Апреля»"
+        },
+        {
+          "time": 240.76,
+          "src": "media/slides/ch12_025.webp",
+          "title": "Книжные узы или отторжение?"
+        },
+        {
+          "time": 259.9,
+          "src": "media/slides/ch12_026.webp",
+          "title": "Влад и Анжела отступают на шаг"
+        },
+        {
+          "time": 269.2,
+          "src": "media/slides/ch12_027.webp",
+          "title": "Грибница в обычной жизни"
+        },
+        {
+          "time": 284.02,
+          "src": "media/slides/ch12_028.webp",
+          "title": "Решать за близкого без его права на выбор"
+        },
+        {
+          "time": 292.96,
+          "src": "media/slides/ch12_029.webp",
+          "title": "Личная долина совести"
+        },
+        {
+          "time": 304.74,
+          "src": "media/slides/ch12_030.webp",
+          "title": "Выбор девятнадцатой главы: сказать «нет»"
+        },
+        {
+          "time": 317.8,
+          "src": "media/slides/ch12_031.webp",
+          "title": "Где проходит наша Долина Совести?"
+        },
+        {
+          "time": 323.44,
+          "src": "media/slides/ch12_032.webp",
+          "title": "Забота, свобода и честный поступок"
+        },
+        {
+          "time": 339.08,
+          "src": "media/slides/ch12_033.webp",
+          "title": "Четыре вопроса для личной проверки"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_c23_ch12_0",
+          "shortsCode": "Круг 23",
+          "time": 73.3,
+          "question": "Почему сознание читателя судорожно ищет выход за Влада — и не находит его?",
+          "anchor": "Почему сознание читателя так упорно ищет выход за Влада и",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c24_ch12_1",
+          "shortsCode": "Круг 24",
+          "time": 157.44,
+          "question": "Почему инаковость Влада пугает так телесно — и при чём здесь древний страх изгнания из стаи?",
+          "anchor": "Почему история о человеке, к которому все привязываются, переживается почти",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c25_ch12_2",
+          "shortsCode": "Круг 25",
+          "time": 240.96,
+          "question": "Почему для одних «Долина Совести» — боль в сердце и «книжные узы», а для других — «душевный гастрит» и «обезжиренный творог»?",
+          "anchor": "Почему один и тот же текст на стыке первых частей",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c26_ch12_3",
+          "shortsCode": "Круг 26",
+          "time": 318.0,
+          "question": "Практика: где в моей жизни проходит моя «Долина Совести» — и где я прячусь от собственного дара?",
+          "anchor": "Где в нашей собственной жизни проходит наша Долина Совести? В",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        }
+      ],
+      "circles": []
+    }
+  ]
+}
