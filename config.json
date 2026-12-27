@@ -196,10 +196,69 @@
           "time": 137.0,
           "question": "Почему книга называется «Долина Совести», а не «Путы» — и почему её проходит только бессовестный?",
           "anchor": "Остановимся на этом с самого порога. Почему смена названия с",
-          "shortSrc": "media/shorts/circle_01.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c01/audio.m4a",
+            "duration": 108.04,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c01/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c01/s01.webp",
+                "depth": "media/short_decks/c01/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 22.26,
+                "src": "media/short_decks/c01/s02.webp",
+                "depth": "media/short_decks/c01/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 34.51,
+                "src": "media/short_decks/c01/s03.webp",
+                "depth": "media/short_decks/c01/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 46.77,
+                "src": "media/short_decks/c01/s04.webp",
+                "depth": "media/short_decks/c01/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 59.02,
+                "src": "media/short_decks/c01/s05.webp",
+                "depth": "media/short_decks/c01/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 71.28,
+                "src": "media/short_decks/c01/s06.webp",
+                "depth": "media/short_decks/c01/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 83.53,
+                "src": "media/short_decks/c01/s07.webp",
+                "depth": "media/short_decks/c01/s07_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 95.79,
+                "src": "media/short_decks/c01/s08.webp",
+                "depth": "media/short_decks/c01/s08_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c02_ch00_1",
@@ -207,10 +266,69 @@
           "time": 219.64,
           "question": "Зачем авторы скрывают природу дара — и почему в этом мире нет «технического спасения»?",
           "anchor": "И вот второй вопрос, который стоит держать в голове, пока",
-          "shortSrc": "media/shorts/circle_02.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c02/audio.m4a",
+            "duration": 129.68,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c02/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c02/s01.webp",
+                "depth": "media/short_decks/c02/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 24.96,
+                "src": "media/short_decks/c02/s02.webp",
+                "depth": "media/short_decks/c02/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 39.92,
+                "src": "media/short_decks/c02/s03.webp",
+                "depth": "media/short_decks/c02/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 54.88,
+                "src": "media/short_decks/c02/s04.webp",
+                "depth": "media/short_decks/c02/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 69.84,
+                "src": "media/short_decks/c02/s05.webp",
+                "depth": "media/short_decks/c02/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 84.8,
+                "src": "media/short_decks/c02/s06.webp",
+                "depth": "media/short_decks/c02/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 99.76,
+                "src": "media/short_decks/c02/s07.webp",
+                "depth": "media/short_decks/c02/s07_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 114.72,
+                "src": "media/short_decks/c02/s08.webp",
+                "depth": "media/short_decks/c02/s08_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         }
       ],
       "circles": []
@@ -451,10 +569,75 @@
           "time": 146.62,
           "question": "Почему дар Влада включается в тот момент, когда он заступается за слабого?",
           "anchor": "Посмотрите на эту первую точку слома. Дар Влада просыпается не",
-          "shortSrc": "media/shorts/circle_03.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c03/audio.m4a",
+            "duration": 116.33,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c03/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c03/s01.webp",
+                "depth": "media/short_decks/c03/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 21.81,
+                "src": "media/short_decks/c03/s02.webp",
+                "depth": "media/short_decks/c03/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 33.63,
+                "src": "media/short_decks/c03/s03.webp",
+                "depth": "media/short_decks/c03/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 45.44,
+                "src": "media/short_decks/c03/s04.webp",
+                "depth": "media/short_decks/c03/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 57.26,
+                "src": "media/short_decks/c03/s05.webp",
+                "depth": "media/short_decks/c03/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 69.07,
+                "src": "media/short_decks/c03/s06.webp",
+                "depth": "media/short_decks/c03/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 80.89,
+                "src": "media/short_decks/c03/s07.webp",
+                "depth": "media/short_decks/c03/s07_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 92.7,
+                "src": "media/short_decks/c03/s08.webp",
+                "depth": "media/short_decks/c03/s08_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 104.52,
+                "src": "media/short_decks/c03/s09.webp",
+                "depth": "media/short_decks/c03/s09_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c04_ch01_1",
@@ -462,10 +645,75 @@
           "time": 329.96,
           "question": "Почему обычная близость превращается в «грибницу» — и с какого момента человек перестаёт быть собой?",
           "anchor": "В этом сне заключён весь ужас первой части романа. Почему",
-          "shortSrc": "media/shorts/circle_04.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c04/audio.m4a",
+            "duration": 114.17,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c04/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c04/s01.webp",
+                "depth": "media/short_decks/c04/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 21.57,
+                "src": "media/short_decks/c04/s02.webp",
+                "depth": "media/short_decks/c04/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 33.15,
+                "src": "media/short_decks/c04/s03.webp",
+                "depth": "media/short_decks/c04/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 44.72,
+                "src": "media/short_decks/c04/s04.webp",
+                "depth": "media/short_decks/c04/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 56.3,
+                "src": "media/short_decks/c04/s05.webp",
+                "depth": "media/short_decks/c04/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 67.87,
+                "src": "media/short_decks/c04/s06.webp",
+                "depth": "media/short_decks/c04/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 79.45,
+                "src": "media/short_decks/c04/s07.webp",
+                "depth": "media/short_decks/c04/s07_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 91.02,
+                "src": "media/short_decks/c04/s08.webp",
+                "depth": "media/short_decks/c04/s08_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 102.6,
+                "src": "media/short_decks/c04/s09.webp",
+                "depth": "media/short_decks/c04/s09_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         }
       ],
       "circles": []
@@ -656,10 +904,81 @@
           "time": 144.72,
           "question": "Почему приёмная мама, любя Влада, едет искать администраторшу Дома малютки?",
           "anchor": "Вот здесь роман бьёт в самое незащищённое место. Мама, которая",
-          "shortSrc": "media/shorts/circle_05.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c05/audio.m4a",
+            "duration": 107.16,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c05/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c05/s01.webp",
+                "depth": "media/short_decks/c05/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 19.72,
+                "src": "media/short_decks/c05/s02.webp",
+                "depth": "media/short_decks/c05/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 29.43,
+                "src": "media/short_decks/c05/s03.webp",
+                "depth": "media/short_decks/c05/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 39.15,
+                "src": "media/short_decks/c05/s04.webp",
+                "depth": "media/short_decks/c05/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 48.86,
+                "src": "media/short_decks/c05/s05.webp",
+                "depth": "media/short_decks/c05/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 58.58,
+                "src": "media/short_decks/c05/s06.webp",
+                "depth": "media/short_decks/c05/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 68.3,
+                "src": "media/short_decks/c05/s07.webp",
+                "depth": "media/short_decks/c05/s07_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 78.01,
+                "src": "media/short_decks/c05/s08.webp",
+                "depth": "media/short_decks/c05/s08_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 87.73,
+                "src": "media/short_decks/c05/s09.webp",
+                "depth": "media/short_decks/c05/s09_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 97.44,
+                "src": "media/short_decks/c05/s10.webp",
+                "depth": "media/short_decks/c05/s10_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         }
       ],
       "circles": []
@@ -880,10 +1199,69 @@
           "time": 58.72,
           "question": "Спасает ли бегство: работает ли «заячья манера» Влада — прятаться и никого не касаться?",
           "anchor": "Но давайте честно спросим себя: разве многолетнее уединение Влада —",
-          "shortSrc": "media/shorts/circle_06.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c06/audio.m4a",
+            "duration": 119.26,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c06/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c06/s01.webp",
+                "depth": "media/short_decks/c06/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 23.66,
+                "src": "media/short_decks/c06/s02.webp",
+                "depth": "media/short_decks/c06/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 37.31,
+                "src": "media/short_decks/c06/s03.webp",
+                "depth": "media/short_decks/c06/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 50.97,
+                "src": "media/short_decks/c06/s04.webp",
+                "depth": "media/short_decks/c06/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 64.63,
+                "src": "media/short_decks/c06/s05.webp",
+                "depth": "media/short_decks/c06/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 78.29,
+                "src": "media/short_decks/c06/s06.webp",
+                "depth": "media/short_decks/c06/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 91.95,
+                "src": "media/short_decks/c06/s07.webp",
+                "depth": "media/short_decks/c06/s07_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 105.6,
+                "src": "media/short_decks/c06/s08.webp",
+                "depth": "media/short_decks/c06/s08_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c07_ch03_1",
@@ -891,10 +1269,75 @@
           "time": 171.8,
           "question": "Зачем «человеку-наркотику» сказки и письма без ответа — может ли творчество заменить живое прикосновение?",
           "anchor": "И здесь возникает один из самых тонких вопросов всей книги.",
-          "shortSrc": "media/shorts/circle_07.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c07/audio.m4a",
+            "duration": 139.02,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c07/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c07/s01.webp",
+                "depth": "media/short_decks/c07/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 24.34,
+                "src": "media/short_decks/c07/s02.webp",
+                "depth": "media/short_decks/c07/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 38.67,
+                "src": "media/short_decks/c07/s03.webp",
+                "depth": "media/short_decks/c07/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 53.01,
+                "src": "media/short_decks/c07/s04.webp",
+                "depth": "media/short_decks/c07/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 67.34,
+                "src": "media/short_decks/c07/s05.webp",
+                "depth": "media/short_decks/c07/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 81.68,
+                "src": "media/short_decks/c07/s06.webp",
+                "depth": "media/short_decks/c07/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 96.01,
+                "src": "media/short_decks/c07/s07.webp",
+                "depth": "media/short_decks/c07/s07_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 110.35,
+                "src": "media/short_decks/c07/s08.webp",
+                "depth": "media/short_decks/c07/s08_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 124.68,
+                "src": "media/short_decks/c07/s09.webp",
+                "depth": "media/short_decks/c07/s09_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         }
       ],
       "circles": []
@@ -1115,10 +1558,69 @@
           "time": 196.62,
           "question": "Почему именно Влад попадает в капкан Анжелы — и почему «железное дерево» всё равно тянется к прикосновению?",
           "anchor": "Стоп. Влад годами оттачивал технику одиночества, умел ускользать от прикосновений",
-          "shortSrc": "media/shorts/circle_08.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c08/audio.m4a",
+            "duration": 122.93,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c08/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c08/s01.webp",
+                "depth": "media/short_decks/c08/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 24.12,
+                "src": "media/short_decks/c08/s02.webp",
+                "depth": "media/short_decks/c08/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 38.23,
+                "src": "media/short_decks/c08/s03.webp",
+                "depth": "media/short_decks/c08/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 52.35,
+                "src": "media/short_decks/c08/s04.webp",
+                "depth": "media/short_decks/c08/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 66.47,
+                "src": "media/short_decks/c08/s05.webp",
+                "depth": "media/short_decks/c08/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 80.58,
+                "src": "media/short_decks/c08/s06.webp",
+                "depth": "media/short_decks/c08/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 94.7,
+                "src": "media/short_decks/c08/s07.webp",
+                "depth": "media/short_decks/c08/s07_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 108.81,
+                "src": "media/short_decks/c08/s08.webp",
+                "depth": "media/short_decks/c08/s08_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c09_ch04_1",
@@ -1126,10 +1628,69 @@
           "time": 355.36,
           "question": "Права ли Анжела, когда обвиняет Влада в трусости — если его отказ реально спас Анне жизнь?",
           "anchor": "Прошлое Анжелы ломает простую картину мира, где есть праведник и",
-          "shortSrc": "media/shorts/circle_09.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c09/audio.m4a",
+            "duration": 132.21,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c09/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c09/s01.webp",
+                "depth": "media/short_decks/c09/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 25.28,
+                "src": "media/short_decks/c09/s02.webp",
+                "depth": "media/short_decks/c09/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 40.55,
+                "src": "media/short_decks/c09/s03.webp",
+                "depth": "media/short_decks/c09/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 55.83,
+                "src": "media/short_decks/c09/s04.webp",
+                "depth": "media/short_decks/c09/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 71.11,
+                "src": "media/short_decks/c09/s05.webp",
+                "depth": "media/short_decks/c09/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 86.38,
+                "src": "media/short_decks/c09/s06.webp",
+                "depth": "media/short_decks/c09/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 101.66,
+                "src": "media/short_decks/c09/s07.webp",
+                "depth": "media/short_decks/c09/s07_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 116.93,
+                "src": "media/short_decks/c09/s08.webp",
+                "depth": "media/short_decks/c09/s08_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         }
       ],
       "circles": []
@@ -1340,10 +1901,75 @@
           "time": 215.08,
           "question": "Нужна ли вообще фантастика, чтобы двое ненавидящих друг друга людей годами не могли разойтись — или «узы» лишь костыли для слова «любовь»?",
           "anchor": "На этом месте у самого трезвого зрителя возникает жёсткий вопрос",
-          "shortSrc": "media/shorts/circle_12.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c12/audio.m4a",
+            "duration": 134.88,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c12/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c12/s01.webp",
+                "depth": "media/short_decks/c12/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 23.88,
+                "src": "media/short_decks/c12/s02.webp",
+                "depth": "media/short_decks/c12/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 37.75,
+                "src": "media/short_decks/c12/s03.webp",
+                "depth": "media/short_decks/c12/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 51.63,
+                "src": "media/short_decks/c12/s04.webp",
+                "depth": "media/short_decks/c12/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 65.5,
+                "src": "media/short_decks/c12/s05.webp",
+                "depth": "media/short_decks/c12/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 79.38,
+                "src": "media/short_decks/c12/s06.webp",
+                "depth": "media/short_decks/c12/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 93.25,
+                "src": "media/short_decks/c12/s07.webp",
+                "depth": "media/short_decks/c12/s07_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 107.13,
+                "src": "media/short_decks/c12/s08.webp",
+                "depth": "media/short_decks/c12/s08_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 121.0,
+                "src": "media/short_decks/c12/s09.webp",
+                "depth": "media/short_decks/c12/s09_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c13_ch05_1",
@@ -1351,10 +1977,69 @@
           "time": 362.96,
           "question": "Где в обычной жизни проходит граница между любовью и наркотической зависимостью?",
           "anchor": "Влад презирает Анжелу, но в секунду прикосновения ловит себя на",
-          "shortSrc": "media/shorts/circle_13.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c13/audio.m4a",
+            "duration": 109.76,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c13/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c13/s01.webp",
+                "depth": "media/short_decks/c13/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 22.47,
+                "src": "media/short_decks/c13/s02.webp",
+                "depth": "media/short_decks/c13/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 34.94,
+                "src": "media/short_decks/c13/s03.webp",
+                "depth": "media/short_decks/c13/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 47.41,
+                "src": "media/short_decks/c13/s04.webp",
+                "depth": "media/short_decks/c13/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 59.88,
+                "src": "media/short_decks/c13/s05.webp",
+                "depth": "media/short_decks/c13/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 72.35,
+                "src": "media/short_decks/c13/s06.webp",
+                "depth": "media/short_decks/c13/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 84.82,
+                "src": "media/short_decks/c13/s07.webp",
+                "depth": "media/short_decks/c13/s07_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 97.29,
+                "src": "media/short_decks/c13/s08.webp",
+                "depth": "media/short_decks/c13/s08_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         }
       ],
       "circles": []
@@ -1585,10 +2270,69 @@
           "time": 225.06,
           "question": "Если ты решил за любимого «ей будет лучше без меня» — это спасение или скрытая власть?",
           "anchor": "Влад сберёг Анне семью и свободу, но сам годами держал",
-          "shortSrc": "media/shorts/circle_10.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c10/audio.m4a",
+            "duration": 106.42,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c10/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c10/s01.webp",
+                "depth": "media/short_decks/c10/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 22.05,
+                "src": "media/short_decks/c10/s02.webp",
+                "depth": "media/short_decks/c10/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 34.11,
+                "src": "media/short_decks/c10/s03.webp",
+                "depth": "media/short_decks/c10/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 46.16,
+                "src": "media/short_decks/c10/s04.webp",
+                "depth": "media/short_decks/c10/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 58.21,
+                "src": "media/short_decks/c10/s05.webp",
+                "depth": "media/short_decks/c10/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 70.26,
+                "src": "media/short_decks/c10/s06.webp",
+                "depth": "media/short_decks/c10/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 82.31,
+                "src": "media/short_decks/c10/s07.webp",
+                "depth": "media/short_decks/c10/s07_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 94.37,
+                "src": "media/short_decks/c10/s08.webp",
+                "depth": "media/short_decks/c10/s08_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c11_ch06_1",
@@ -1596,10 +2340,63 @@
           "time": 389.34,
           "question": "Почему максимальная порядочность героя не спасает от катастрофы — и какой в ней тогда смысл?",
           "anchor": "Влад кроток, порядочен, спасает врачей, не ищет ни власти, ни",
-          "shortSrc": "media/shorts/circle_11.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c11/audio.m4a",
+            "duration": 97.2,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c11/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 9.72,
+                "src": "media/short_decks/c11/s01.webp",
+                "depth": "media/short_decks/c11/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 22.22,
+                "src": "media/short_decks/c11/s02.webp",
+                "depth": "media/short_decks/c11/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 34.71,
+                "src": "media/short_decks/c11/s03.webp",
+                "depth": "media/short_decks/c11/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 47.21,
+                "src": "media/short_decks/c11/s04.webp",
+                "depth": "media/short_decks/c11/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 59.71,
+                "src": "media/short_decks/c11/s05.webp",
+                "depth": "media/short_decks/c11/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 72.21,
+                "src": "media/short_decks/c11/s06.webp",
+                "depth": "media/short_decks/c11/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 84.7,
+                "src": "media/short_decks/c11/s07.webp",
+                "depth": "media/short_decks/c11/s07_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         }
       ],
       "circles": []
@@ -1765,10 +2562,75 @@
           "time": 301.96,
           "question": "Почему от уз Анжелы выживает «пустой» Ярик Доний, а Богорад, Иза и Агния вообще уходят живыми?",
           "anchor": "Живой и способный любить художник Соник погибает, а пустой Ярик",
-          "shortSrc": "media/shorts/circle_16.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c16/audio.m4a",
+            "duration": 133.4,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c16/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c16/s01.webp",
+                "depth": "media/short_decks/c16/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 23.71,
+                "src": "media/short_decks/c16/s02.webp",
+                "depth": "media/short_decks/c16/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 37.42,
+                "src": "media/short_decks/c16/s03.webp",
+                "depth": "media/short_decks/c16/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 51.13,
+                "src": "media/short_decks/c16/s04.webp",
+                "depth": "media/short_decks/c16/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 64.84,
+                "src": "media/short_decks/c16/s05.webp",
+                "depth": "media/short_decks/c16/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 78.56,
+                "src": "media/short_decks/c16/s06.webp",
+                "depth": "media/short_decks/c16/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 92.27,
+                "src": "media/short_decks/c16/s07.webp",
+                "depth": "media/short_decks/c16/s07_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 105.98,
+                "src": "media/short_decks/c16/s08.webp",
+                "depth": "media/short_decks/c16/s08_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 119.69,
+                "src": "media/short_decks/c16/s09.webp",
+                "depth": "media/short_decks/c16/s09_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         }
       ],
       "circles": []
@@ -1949,10 +2811,75 @@
           "time": 133.38,
           "question": "Почему люди сами тянутся в рабство — чем «узы» соблазнительны для тех, кто в них попадает?",
           "anchor": "Вокруг Влада и Анжелы снова и снова собираются люди, жадно",
-          "shortSrc": "media/shorts/circle_14.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c14/audio.m4a",
+            "duration": 116.8,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c14/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c14/s01.webp",
+                "depth": "media/short_decks/c14/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 21.87,
+                "src": "media/short_decks/c14/s02.webp",
+                "depth": "media/short_decks/c14/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 33.73,
+                "src": "media/short_decks/c14/s03.webp",
+                "depth": "media/short_decks/c14/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 45.6,
+                "src": "media/short_decks/c14/s04.webp",
+                "depth": "media/short_decks/c14/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 57.47,
+                "src": "media/short_decks/c14/s05.webp",
+                "depth": "media/short_decks/c14/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 69.33,
+                "src": "media/short_decks/c14/s06.webp",
+                "depth": "media/short_decks/c14/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 81.2,
+                "src": "media/short_decks/c14/s07.webp",
+                "depth": "media/short_decks/c14/s07_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 93.07,
+                "src": "media/short_decks/c14/s08.webp",
+                "depth": "media/short_decks/c14/s08_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 104.93,
+                "src": "media/short_decks/c14/s09.webp",
+                "depth": "media/short_decks/c14/s09_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c19_ch08_1",
@@ -1960,10 +2887,69 @@
           "time": 354.48,
           "question": "Имеет ли «иной» право на ребёнка — и почему Влад в ужасе обрывает разговор о продолжении рода?",
           "anchor": "Именно вопрос о ребёнке вызывает у Влада самый жёсткий, безапелляционный",
-          "shortSrc": "media/shorts/circle_19.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c19/audio.m4a",
+            "duration": 129.57,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c19/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c19/s01.webp",
+                "depth": "media/short_decks/c19/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 24.95,
+                "src": "media/short_decks/c19/s02.webp",
+                "depth": "media/short_decks/c19/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 39.89,
+                "src": "media/short_decks/c19/s03.webp",
+                "depth": "media/short_decks/c19/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 54.84,
+                "src": "media/short_decks/c19/s04.webp",
+                "depth": "media/short_decks/c19/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 69.78,
+                "src": "media/short_decks/c19/s05.webp",
+                "depth": "media/short_decks/c19/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 84.73,
+                "src": "media/short_decks/c19/s06.webp",
+                "depth": "media/short_decks/c19/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 99.68,
+                "src": "media/short_decks/c19/s07.webp",
+                "depth": "media/short_decks/c19/s07_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 114.62,
+                "src": "media/short_decks/c19/s08.webp",
+                "depth": "media/short_decks/c19/s08_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         }
       ],
       "circles": []
@@ -2164,10 +3150,75 @@
           "time": 173.86,
           "question": "Большой дар и бегство от власти: чем Анжела и Влад отличаются от Гриффина — и от «человека-магнита» Кости Жмуркина?",
           "anchor": "Остановимся в этом стеклянном зале под водой. В руках у",
-          "shortSrc": "media/shorts/circle_15.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c15/audio.m4a",
+            "duration": 137.65,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c15/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c15/s01.webp",
+                "depth": "media/short_decks/c15/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 24.18,
+                "src": "media/short_decks/c15/s02.webp",
+                "depth": "media/short_decks/c15/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 38.37,
+                "src": "media/short_decks/c15/s03.webp",
+                "depth": "media/short_decks/c15/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 52.55,
+                "src": "media/short_decks/c15/s04.webp",
+                "depth": "media/short_decks/c15/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 66.73,
+                "src": "media/short_decks/c15/s05.webp",
+                "depth": "media/short_decks/c15/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 80.92,
+                "src": "media/short_decks/c15/s06.webp",
+                "depth": "media/short_decks/c15/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 95.1,
+                "src": "media/short_decks/c15/s07.webp",
+                "depth": "media/short_decks/c15/s07_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 109.28,
+                "src": "media/short_decks/c15/s08.webp",
+                "depth": "media/short_decks/c15/s08_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 123.47,
+                "src": "media/short_decks/c15/s09.webp",
+                "depth": "media/short_decks/c15/s09_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c18_ch09_1",
@@ -2175,10 +3226,63 @@
           "time": 267.22,
           "question": "На чём держится совесть, если сверху нет ни Бога, ни награды — и почему «власть во благо» всегда оборачивается насилием?",
           "anchor": "Влад — человек без религиозной опоры, без обещанной награды свыше.",
-          "shortSrc": "media/shorts/circle_18.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c18/audio.m4a",
+            "duration": 130.73,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c18/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c18/s01.webp",
+                "depth": "media/short_decks/c18/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 27.25,
+                "src": "media/short_decks/c18/s02.webp",
+                "depth": "media/short_decks/c18/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 44.49,
+                "src": "media/short_decks/c18/s03.webp",
+                "depth": "media/short_decks/c18/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 61.74,
+                "src": "media/short_decks/c18/s04.webp",
+                "depth": "media/short_decks/c18/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 78.99,
+                "src": "media/short_decks/c18/s05.webp",
+                "depth": "media/short_decks/c18/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 96.24,
+                "src": "media/short_decks/c18/s06.webp",
+                "depth": "media/short_decks/c18/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 113.48,
+                "src": "media/short_decks/c18/s07.webp",
+                "depth": "media/short_decks/c18/s07_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         }
       ],
       "circles": []
@@ -2369,10 +3473,63 @@
           "time": 181.94,
           "question": "Неразрешимое противоречие: бежать от дара и не жить — или взять власть и сломать чужую волю?",
           "anchor": "Мы стоим на самом дне романа — перед стеной, которую",
-          "shortSrc": "media/shorts/circle_20.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c20/audio.m4a",
+            "duration": 125.48,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c20/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c20/s01.webp",
+                "depth": "media/short_decks/c20/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 26.5,
+                "src": "media/short_decks/c20/s02.webp",
+                "depth": "media/short_decks/c20/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 42.99,
+                "src": "media/short_decks/c20/s03.webp",
+                "depth": "media/short_decks/c20/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 59.49,
+                "src": "media/short_decks/c20/s04.webp",
+                "depth": "media/short_decks/c20/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 75.99,
+                "src": "media/short_decks/c20/s05.webp",
+                "depth": "media/short_decks/c20/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 92.49,
+                "src": "media/short_decks/c20/s06.webp",
+                "depth": "media/short_decks/c20/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 108.98,
+                "src": "media/short_decks/c20/s07.webp",
+                "depth": "media/short_decks/c20/s07_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c17_ch10_1",
@@ -2380,10 +3537,69 @@
           "time": 266.04,
           "question": "Откуда берётся совесть у «грибницы» — и почему у Анжелы был «шанс стать человеком»?",
           "anchor": "Вслушаемся в эту фразу — про шанс стать человеком. По",
-          "shortSrc": "media/shorts/circle_17.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c17/audio.m4a",
+            "duration": 112.18,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c17/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c17/s01.webp",
+                "depth": "media/short_decks/c17/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 22.77,
+                "src": "media/short_decks/c17/s02.webp",
+                "depth": "media/short_decks/c17/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 35.55,
+                "src": "media/short_decks/c17/s03.webp",
+                "depth": "media/short_decks/c17/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 48.32,
+                "src": "media/short_decks/c17/s04.webp",
+                "depth": "media/short_decks/c17/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 61.09,
+                "src": "media/short_decks/c17/s05.webp",
+                "depth": "media/short_decks/c17/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 73.86,
+                "src": "media/short_decks/c17/s06.webp",
+                "depth": "media/short_decks/c17/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 86.64,
+                "src": "media/short_decks/c17/s07.webp",
+                "depth": "media/short_decks/c17/s07_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 99.41,
+                "src": "media/short_decks/c17/s08.webp",
+                "depth": "media/short_decks/c17/s08_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         }
       ],
       "circles": []
@@ -2559,10 +3775,75 @@
           "time": 242.1,
           "question": "Почему свобода обнять любимую приходит к Владу только вместе со смертным приговором?",
           "anchor": "Поразительный парадокс: сцена, в которой герой уверен в своей скорой",
-          "shortSrc": "media/shorts/circle_21.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c21/audio.m4a",
+            "duration": 130.89,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c21/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c21/s01.webp",
+                "depth": "media/short_decks/c21/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 23.43,
+                "src": "media/short_decks/c21/s02.webp",
+                "depth": "media/short_decks/c21/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 36.86,
+                "src": "media/short_decks/c21/s03.webp",
+                "depth": "media/short_decks/c21/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 50.3,
+                "src": "media/short_decks/c21/s04.webp",
+                "depth": "media/short_decks/c21/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 63.73,
+                "src": "media/short_decks/c21/s05.webp",
+                "depth": "media/short_decks/c21/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 77.16,
+                "src": "media/short_decks/c21/s06.webp",
+                "depth": "media/short_decks/c21/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 90.59,
+                "src": "media/short_decks/c21/s07.webp",
+                "depth": "media/short_decks/c21/s07_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 104.03,
+                "src": "media/short_decks/c21/s08.webp",
+                "depth": "media/short_decks/c21/s08_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 117.46,
+                "src": "media/short_decks/c21/s09.webp",
+                "depth": "media/short_decks/c21/s09_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c22_ch11_1",
@@ -2570,10 +3851,69 @@
           "time": 339.78,
           "question": "Выжил ли Влад на самом деле — и что меняется в смысле романа, если узы порвались до выстрела?",
           "anchor": "Выжил ли Влад на самом деле — неужели предельное отвращение",
-          "shortSrc": "media/shorts/circle_22.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c22/audio.m4a",
+            "duration": 101.29,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c22/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c22/s01.webp",
+                "depth": "media/short_decks/c22/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 21.41,
+                "src": "media/short_decks/c22/s02.webp",
+                "depth": "media/short_decks/c22/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 32.82,
+                "src": "media/short_decks/c22/s03.webp",
+                "depth": "media/short_decks/c22/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 44.23,
+                "src": "media/short_decks/c22/s04.webp",
+                "depth": "media/short_decks/c22/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 55.65,
+                "src": "media/short_decks/c22/s05.webp",
+                "depth": "media/short_decks/c22/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 67.06,
+                "src": "media/short_decks/c22/s06.webp",
+                "depth": "media/short_decks/c22/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 78.47,
+                "src": "media/short_decks/c22/s07.webp",
+                "depth": "media/short_decks/c22/s07_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 89.88,
+                "src": "media/short_decks/c22/s08.webp",
+                "depth": "media/short_decks/c22/s08_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         }
       ],
       "circles": []
@@ -2759,10 +4099,81 @@
           "time": 73.3,
           "question": "Почему сознание читателя судорожно ищет выход за Влада — и не находит его?",
           "anchor": "Почему сознание читателя так упорно ищет выход за Влада и",
-          "shortSrc": "media/shorts/circle_23.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c23/audio.m4a",
+            "duration": 124.32,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c23/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c23/s01.webp",
+                "depth": "media/short_decks/c23/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 21.43,
+                "src": "media/short_decks/c23/s02.webp",
+                "depth": "media/short_decks/c23/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 32.86,
+                "src": "media/short_decks/c23/s03.webp",
+                "depth": "media/short_decks/c23/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 44.3,
+                "src": "media/short_decks/c23/s04.webp",
+                "depth": "media/short_decks/c23/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 55.73,
+                "src": "media/short_decks/c23/s05.webp",
+                "depth": "media/short_decks/c23/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 67.16,
+                "src": "media/short_decks/c23/s06.webp",
+                "depth": "media/short_decks/c23/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 78.59,
+                "src": "media/short_decks/c23/s07.webp",
+                "depth": "media/short_decks/c23/s07_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 90.02,
+                "src": "media/short_decks/c23/s08.webp",
+                "depth": "media/short_decks/c23/s08_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 101.46,
+                "src": "media/short_decks/c23/s09.webp",
+                "depth": "media/short_decks/c23/s09_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 112.89,
+                "src": "media/short_decks/c23/s10.webp",
+                "depth": "media/short_decks/c23/s10_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c24_ch12_1",
@@ -2770,10 +4181,69 @@
           "time": 157.44,
           "question": "Почему инаковость Влада пугает так телесно — и при чём здесь древний страх изгнания из стаи?",
           "anchor": "Почему история о человеке, к которому все привязываются, переживается почти",
-          "shortSrc": "media/shorts/circle_24.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c24/audio.m4a",
+            "duration": 126.62,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c24/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c24/s01.webp",
+                "depth": "media/short_decks/c24/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 24.58,
+                "src": "media/short_decks/c24/s02.webp",
+                "depth": "media/short_decks/c24/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 39.16,
+                "src": "media/short_decks/c24/s03.webp",
+                "depth": "media/short_decks/c24/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 53.73,
+                "src": "media/short_decks/c24/s04.webp",
+                "depth": "media/short_decks/c24/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 68.31,
+                "src": "media/short_decks/c24/s05.webp",
+                "depth": "media/short_decks/c24/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 82.89,
+                "src": "media/short_decks/c24/s06.webp",
+                "depth": "media/short_decks/c24/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 97.47,
+                "src": "media/short_decks/c24/s07.webp",
+                "depth": "media/short_decks/c24/s07_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 112.04,
+                "src": "media/short_decks/c24/s08.webp",
+                "depth": "media/short_decks/c24/s08_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c25_ch12_2",
@@ -2781,10 +4251,69 @@
           "time": 240.96,
           "question": "Почему для одних «Долина Совести» — боль в сердце и «книжные узы», а для других — «душевный гастрит» и «обезжиренный творог»?",
           "anchor": "Почему один и тот же текст на стыке первых частей",
-          "shortSrc": "media/shorts/circle_25.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c25/audio.m4a",
+            "duration": 117.96,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c25/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c25/s01.webp",
+                "depth": "media/short_decks/c25/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 23.49,
+                "src": "media/short_decks/c25/s02.webp",
+                "depth": "media/short_decks/c25/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 36.99,
+                "src": "media/short_decks/c25/s03.webp",
+                "depth": "media/short_decks/c25/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 50.48,
+                "src": "media/short_decks/c25/s04.webp",
+                "depth": "media/short_decks/c25/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 63.98,
+                "src": "media/short_decks/c25/s05.webp",
+                "depth": "media/short_decks/c25/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 77.47,
+                "src": "media/short_decks/c25/s06.webp",
+                "depth": "media/short_decks/c25/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 90.97,
+                "src": "media/short_decks/c25/s07.webp",
+                "depth": "media/short_decks/c25/s07_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 104.46,
+                "src": "media/short_decks/c25/s08.webp",
+                "depth": "media/short_decks/c25/s08_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c26_ch12_3",
@@ -2792,10 +4321,69 @@
           "time": 318.0,
           "question": "Практика: где в моей жизни проходит моя «Долина Совести» — и где я прячусь от собственного дара?",
           "anchor": "Где в нашей собственной жизни проходит наша Долина Совести? В",
-          "shortSrc": "media/shorts/circle_26.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c26/audio.m4a",
+            "duration": 114.17,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c26/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c26/s01.webp",
+                "depth": "media/short_decks/c26/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 23.02,
+                "src": "media/short_decks/c26/s02.webp",
+                "depth": "media/short_decks/c26/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 36.04,
+                "src": "media/short_decks/c26/s03.webp",
+                "depth": "media/short_decks/c26/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 49.06,
+                "src": "media/short_decks/c26/s04.webp",
+                "depth": "media/short_decks/c26/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 62.09,
+                "src": "media/short_decks/c26/s05.webp",
+                "depth": "media/short_decks/c26/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 75.11,
+                "src": "media/short_decks/c26/s06.webp",
+                "depth": "media/short_decks/c26/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 88.13,
+                "src": "media/short_decks/c26/s07.webp",
+                "depth": "media/short_decks/c26/s07_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 101.15,
+                "src": "media/short_decks/c26/s08.webp",
+                "depth": "media/short_decks/c26/s08_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         }
       ],
       "circles": []
